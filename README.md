@@ -4,6 +4,10 @@ An introductory **informatics / computer science** quiz originally built as **Ad
 
 The author built this as a student as part of a larger project. It was not officially used by the faculty—it was a small interactive piece aimed at making enrollment outreach a bit more engaging.
 
+## Play online
+
+**[https://milihwork.github.io/fit-quiz-2009/](https://milihwork.github.io/fit-quiz-2009/)** — open in a modern browser (no Flash plugin required; uses [Ruffle](https://ruffle.rs/)).
+
 ## Screenshots
 
 ![Language / menu](screenshots/gameplay_menu.png)
