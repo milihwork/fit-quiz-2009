@@ -1,0 +1,825 @@
+<?xml version="1.0" encoding="utf-8"?>
+<quiz>
+<globalSettings titleText="EXPERT LEVEL" titleSize="24" />
+
+<pitanje> 
+<setup claim="The standard port used for HTTP is:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" />
+<odgovori choice="21" />
+<odgovori choice="80" correct="1" /> 
+<odgovori choice="135" /> 
+<odgovori choice="443" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Pagefile is used for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" />
+<odgovori choice="virtual memory" correct="1" />
+<odgovori choice="file system" /> 
+<odgovori choice="starting Windows" /> 
+<odgovori choice="shutting down Windows" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="In Linux, typing 'chmod 007 file.txt' means:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" />
+<odgovori choice="-|rwx|rwx|rwx"  />
+<odgovori choice="-|rwx|---|rwx" /> 
+<odgovori choice="-|---|---|rwx" correct="1"/> 
+<odgovori choice="'chmod 007' is not a valid command" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Which of the following terms does NOT relate to wireless networking?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" />
+<odgovori choice="HomePlug" correct="1" />
+<odgovori choice="IR (Infrared)" /> 
+<odgovori choice="802.11g" /> 
+<odgovori choice="Bluetooth" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="What was the maximum capacity of the ancient 5.25-inch floppy disks?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="360 kB" /> 
+<odgovori choice="720 kB" /> 
+<odgovori choice="1.20 MB" correct="1" />
+<odgovori choice="1.44 MB" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="How many pipeline stages does the Pentium 4E (3.4 GHz) consist of?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="31" correct="1" />
+<odgovori choice="20" /> 
+<odgovori choice="24" /> 
+<odgovori choice="12" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Which of the following terms does NOT denote a battery type?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="lithium-polymer" /> 
+<odgovori choice="nickel-metal hydride" /> 
+<odgovori choice="graphite-ferroxide" correct="1" />
+<odgovori choice="lithium-ion" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="What is steganography?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="using quantum mechanics to transfer encrypted messages within photos" /> 
+<odgovori choice="using recursive or multiple encryption on a single message" /> 
+<odgovori choice="hiding a secret message within another message or file" correct="1" />
+<odgovori choice="an advanced shorthand technique intended for computer use" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="At which OSI layer does a router operate?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Layer 1" />
+<odgovori choice="Layer 2" /> 
+<odgovori choice="Layer 3" correct="1" /> 
+<odgovori choice="Layer 4" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Which extension will you NOT find on a DVD-Video disc?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="MPG" correct="1" />
+<odgovori choice="IFO" /> 
+<odgovori choice="VOB" /> 
+<odgovori choice="BUP" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="What is placed between the processor and the heatsink?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="thermal paste" correct="1" />
+<odgovori choice="glass wool" /> 
+<odgovori choice="conductive plate" /> 
+<odgovori choice="copper plating" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="What does MAME do?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" />
+<odgovori choice="it is a hacker tool for developing trojans" /> 
+<odgovori choice="it allows playing old arcade games on a PC" correct="1" />
+<odgovori choice="it manages Windows services running in the background" /> 
+<odgovori choice="it regulates battery consumption in laptops" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="BitTorrent is a:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="encryption standard" /> 
+<odgovori choice="alternative GUI for Linux" /> 
+<odgovori choice="Spanish detective from the movies, computer edition" /> 
+<odgovori choice="peer-to-peer protocol" correct="1" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="How many pixels are in a flat monitor with a resolution of 1,280x1,024?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="728,110" /> 
+<odgovori choice="1,310,720" correct="1" />
+<odgovori choice="1,920,000" /> 
+<odgovori choice="2,560,000" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Which Intel processor was the first to implement AMD's 64-bit extensions?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" />
+<odgovori choice="Xeon" correct="1" />
+<odgovori choice="Pentium 4" /> 
+<odgovori choice="Centrino" /> 
+<odgovori choice="i960" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="What was the codename of the Microsoft OS following Windows XP?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" />
+<odgovori choice="Longhorn" correct="1" />
+<odgovori choice="Bullhorn" /> 
+<odgovori choice="Jaegerhorn" /> 
+<odgovori choice="Leghorn" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="RAID 0 is technically not RAID because it lacks:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="four disks in each array" /> 
+<odgovori choice="data integrity control" /> 
+<odgovori choice="redundancy" correct="1" />
+<odgovori choice="CRC verification" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Continue the sequence: QWE, ASD..." W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="YXC" correct="1" />
+<odgovori choice="USB" /> 
+<odgovori choice="DDR" /> 
+<odgovori choice="WSX" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Which of the following is NOT a video compression standard?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" />
+<odgovori choice="DivX" /> 
+<odgovori choice="H.264" /> 
+<odgovori choice="AVI" correct="1" />
+<odgovori choice="XviD" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="What does RMS represent in audio systems?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="continuous power output" correct="1" />
+<odgovori choice="number of watts per channel" /> 
+<odgovori choice="resistance in ohms" /> 
+<odgovori choice="loudness achievable before system damage occurs" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="At which institute was the MP3 standard developed?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Bell Labs" /> 
+<odgovori choice="Fraunhofer" correct="1" />
+<odgovori choice="Siemens Integrated Circuits" /> 
+<odgovori choice="Sound International" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Which number is closest to the capacity of a standard DVD-9 disc?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="4.7 GB" /> 
+<odgovori choice="8.5 GB" /> 
+<odgovori choice="9.4 GB" correct="1" />
+<odgovori choice="12.32 GB" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Which term denotes the architecture of Intel's Pentium 4 processors?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" />
+<odgovori choice="P6" /> 
+<odgovori choice="P7" correct="1" />
+<odgovori choice="NetBurst" /> 
+<odgovori choice="HyperThreading" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Public-key cryptography is also known as:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="symmetric cryptography" /> 
+<odgovori choice="concentric cryptography" /> 
+<odgovori choice="public cryptography" /> 
+<odgovori choice="asymmetric cryptography" correct="1" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Which applies to Windows XP Professional 32-bit: (select 2)" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="check" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="maximum 2 physical processors" correct="1"/> 
+<odgovori choice="maximum 4 physical processors" /> 
+<odgovori choice="maximum 4 GB RAM (theoretical)"  correct="1"/> 
+<odgovori choice="maximum 8 GB RAM (theoretical)" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="How many wires transmit signal in an Ethernet cable?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="three pairs" /> 
+<odgovori choice="four wires" correct="1" />
+<odgovori choice="three wires" /> 
+<odgovori choice="four pairs" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Why is high bandwidth between Southbridge and Northbridge essential?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" />
+<odgovori choice="to support I/O devices connected to the Southbridge" correct="1" />
+<odgovori choice="to reduce memory bus traffic latency" /> 
+<odgovori choice="to eliminate performance bottlenecks for optical discs" /> 
+<odgovori choice="to support next-gen low-latency applications (e.g., VoIP)" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Lasers in Blu-Ray recorders use what light wavelength:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" />
+<odgovori choice="red" /> 
+<odgovori choice="infrared" /> 
+<odgovori choice="blue-violet" correct="1" />
+<odgovori choice="blue" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="What does 'Matrix' refer to in Intel's Alderwood/Grantsdale chipsets?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="a RAID protocol allowing a combination of RAID 0 and RAID 1 on two disks" correct="1" />
+<odgovori choice="a more efficient way of flushing buffers" /> 
+<odgovori choice="a marketing deal Intel made with the Wachowskis for their next film" /> 
+<odgovori choice="a faster way to sync data between PCI Express and the memory controller" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="What is a Gigabyte?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="10,242 bytes" /> 
+<odgovori choice="1,099,511,627,776 bytes" /> 
+<odgovori choice="1,124,511,627,776 bytes" /> 
+<odgovori choice="1,073,741,824 bytes" correct="1" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Which medium uses ATRAC audio compression?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Audio CD" /> 
+<odgovori choice="DVD-Video" /> 
+<odgovori choice="DAT" /> 
+<odgovori choice="MiniDisc" correct="1" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="What is the L2 cache of an Athlon 64 3000+?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="128 kB" /> 
+<odgovori choice="256 kB" /> 
+<odgovori choice="512 kB" correct="1" />
+<odgovori choice="1024 kB" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Which of the following is NOT a characteristic of Object-Oriented Programming?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="polymorphism" /> 
+<odgovori choice="bifurcation" correct="1" />
+<odgovori choice="encapsulation" /> 
+<odgovori choice="inheritance" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="How many dB of dynamic range does each bit add in signal digitization?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="1 dB" /> 
+<odgovori choice="3 dB" /> 
+<odgovori choice="6 dB" correct="1" />
+<odgovori choice="10 dB" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Which chipset does NOT support dual-channel memory?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="VIA PT880" /> 
+<odgovori choice="Intel 865G" /> 
+<odgovori choice="Intel 840" /> 
+<odgovori choice="Intel 815" correct="1" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Which color usually denotes the ground wire in a power connector?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="blue" /> 
+<odgovori choice="red" /> 
+<odgovori choice="green" /> 
+<odgovori choice="black" correct="1" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Which company does NOT hold a license to produce chipsets for Pentium 4?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="nVidia" correct="1" />
+<odgovori choice="ATI" /> 
+<odgovori choice="SiS" /> 
+<odgovori choice="VIA" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Which socket does NOT support AMD processors?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Socket 939" /> 
+<odgovori choice="Socket 704" correct="1" />
+<odgovori choice="Socket 754" /> 
+<odgovori choice="Socket 940" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Who manufactured the graphics accelerator in the Xbox console?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="ATI" /> 
+<odgovori choice="Trident" /> 
+<odgovori choice="Intel" /> 
+<odgovori choice="nVidia" correct="1" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="What does the abbreviation XLR stand for in audio technology?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Extremely Low Resistance" correct="1" />
+<odgovori choice="Extended Link Ray" /> 
+<odgovori choice="Extrusion Left Right" /> 
+<odgovori choice="Extremely Loud Relay" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Which of the following games has no network component?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Splinter Cell: Pandora Tomorrow" /> 
+<odgovori choice="Warcraft III" />
+<odgovori choice="Morrowind" correct="1" />
+<odgovori choice="IL-2 Sturmovik" />
+</pitanje>
+
+<pitanje> 
+<setup claim="What does the SCSI interface actually mean?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="has no meaning" /> 
+<odgovori choice="System Communication Standard Interconnection" />
+<odgovori choice="Small Computer System Interface" correct="1"/>
+<odgovori choice="Software Computer for Super Internet" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="What does 3Com stand for?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Computer - commuting community" /> 
+<odgovori choice="Communication Computers Corporation" />
+<odgovori choice="Computers Communication Compatibility" correct="1"/>
+<odgovori choice="Computer Calls Company" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="What does the abbreviation AMD stand for?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="has no meaning" /> 
+<odgovori choice="Automated Micro Dimension" />
+<odgovori choice="Advanced Motor Down" />
+<odgovori choice="Advanced Micro Devices" correct="1"/>
+</pitanje> 
+
+<pitanje> 
+<setup claim="The abbreviation 'GW' in GW-BASIC stands for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="GeoWorks" /> 
+<odgovori choice="Generic Working" />
+<odgovori choice="Gee Whiz" correct="1"/>
+<odgovori choice="Gradient Waves" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="How much RAM and ROM did the first TRS-80 computer have?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="4K" correct="1"/> 
+<odgovori choice="8K" />
+<odgovori choice="16K" />
+<odgovori choice="64K" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="How many lines of text did the Commodore VIC-20 display on screen?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="18" /> 
+<odgovori choice="20" />
+<odgovori choice="22" correct="1"/>
+<odgovori choice="24" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="IBM also produced floppy disks. What was the diameter of their first floppies?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="5" /> 
+<odgovori choice="8" correct="1"/>
+<odgovori choice="12" />
+<odgovori choice="16" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Which author is associated with games like Civilization and F-19 Stealth Fighter?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="John Carmack" /> 
+<odgovori choice="Sid Meier" correct="1"/>
+<odgovori choice="Peter Molyneux" />
+<odgovori choice="John Romero" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Which Iomega product stores exactly 100 MB of data?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Jaz" /> 
+<odgovori choice="Zip" correct="1"/>
+<odgovori choice="Bernoulli" />
+<odgovori choice="Hard drive" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Which early personal computer was named after a Star Trek location?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="IMSAI" /> 
+<odgovori choice="SOL" />
+<odgovori choice="Altair 8800" correct="1"/>
+<odgovori choice="Apple II" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="In 1994, the most common PC operating system was:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="CP/M" /> 
+<odgovori choice="Windows 3.1x" />
+<odgovori choice="DOS" correct="1"/>
+<odgovori choice="Linux" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="In late 1996, which company released the first 3D accelerator chip?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Rendition" /> 
+<odgovori choice="Diamond" />
+<odgovori choice="Intel" />
+<odgovori choice="3dfx" correct="1"/>
+</pitanje> 
+
+<pitanje> 
+<setup claim="What was the engine name for Netscape Navigator 5.0?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Gricko" /> 
+<odgovori choice="Gecko" correct="1"/>
+<odgovori choice="Thunderbird" />
+<odgovori choice="Firefox" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Which of the following is NOT a file format?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="JPEG" /> 
+<odgovori choice="MPEG" />
+<odgovori choice="DPEG" correct="1"/>
+<odgovori choice="TIFF" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="In what year did IBM release the first version of DOS for PCs?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="1980" /> 
+<odgovori choice="1981" correct="1"/>
+<odgovori choice="1982" />
+<odgovori choice="1983" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Which well-known search engine was designed and built by Digital:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="AltaVista" correct="1"/> 
+<odgovori choice="Google" />
+<odgovori choice="Yahoo!" />
+<odgovori choice="BigFoot" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Which company patented the transistor in 1948?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="IBM" /> 
+<odgovori choice="Bell Labs" correct="1"/>
+<odgovori choice="Sun" />
+<odgovori choice="MIT" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="A website accessible only within a specific organization is called:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="LAN" /> 
+<odgovori choice="Ethernet" />
+<odgovori choice="Intranet" correct="1"/>
+<odgovori choice="Extranet" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Who developed MS Internet Explorer 1.0 for Microsoft?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Netscape" /> 
+<odgovori choice="Spyglass" correct="1"/>
+<odgovori choice="Oracle" />
+<odgovori choice="NCSA" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Which of the following word processors is the oldest:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="MS Word" /> 
+<odgovori choice="WordStar" correct="1"/>
+<odgovori choice="WordPerfect" />
+<odgovori choice="Joe" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="The first IBM PC had a hard drive capacity of:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="1.44 MB" /> 
+<odgovori choice="5 MB" />
+<odgovori choice="10 MB" correct="1"/>
+<odgovori choice="40 MB" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="The part of a robot responsible for its movement is called:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="actuator" correct="1"/> 
+<odgovori choice="servo" />
+<odgovori choice="motor" />
+<odgovori choice="launcher" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="In what device was Sun's Java first used?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="calculator" /> 
+<odgovori choice="remote control" correct="1"/>
+<odgovori choice="PDA" />
+<odgovori choice="mobile phone" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="In what year did the first ISP appear?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="1991" /> 
+<odgovori choice="1993" correct="1"/>
+<odgovori choice="1995" />
+<odgovori choice="1997" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Who purchased Digital in 1998 for $9.3 billion?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Compaq" correct="1"/> 
+<odgovori choice="E-machines" />
+<odgovori choice="Hewlett-Packard" />
+<odgovori choice="Apple" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="How many pins must a MIDI socket have?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="5" correct="1"/> 
+<odgovori choice="7" />
+<odgovori choice="11" />
+<odgovori choice="15" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="What is the internet domain for Antarctica?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice=".aa" /> 
+<odgovori choice=".aq" correct="1"/>
+<odgovori choice=".an" />
+<odgovori choice=".ax" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Bill Gates celebrated his bachelor party:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="in Hawaii" correct="1"/> 
+<odgovori choice="on top of the Empire State Building" />
+<odgovori choice="in the Grand Canyon" />
+<odgovori choice="on the Great Wall of China" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="IP addresses are currently 32-bit. How long will they be in IPv6?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="64" /> 
+<odgovori choice="128" correct="1"/>
+<odgovori choice="256" />
+<odgovori choice="512" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="The codename for Windows 95 was:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="New York" /> 
+<odgovori choice="Windows 4" />
+<odgovori choice="Dallas" />
+<odgovori choice="Chicago" correct="1"/>
+</pitanje> 
+
+<pitanje> 
+<setup claim="Which of the following is NOT a type of keyboard?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="membrane" /> 
+<odgovori choice="pico" correct="1"/>
+<odgovori choice="chiclet" />
+<odgovori choice="ergonomic" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="What name links dBase, Paradox, C++, and Delphi?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Hewlett-Packard" /> 
+<odgovori choice="Borland" correct="1"/>
+<odgovori choice="Microsoft" />
+<odgovori choice="Adobe" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="The predecessor to the C language was:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="BASIC" /> 
+<odgovori choice="Pascal" />
+<odgovori choice="B" correct="1"/>
+<odgovori choice="C++" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="The first Graphical User Interface (GUI) was produced in the 70s by:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Xerox" correct="1"/> 
+<odgovori choice="Microsoft" />
+<odgovori choice="Atari" />
+<odgovori choice="Apple" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Which of the following is NOT an HTML tag?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="&lt;td&gt;" /> 
+<odgovori choice="&lt;tr&gt;" />
+<odgovori choice="&lt;dd&gt;" />
+<odgovori choice="&lt;ddo&gt;" correct="1"/>
+</pitanje> 
+
+<pitanje> 
+<setup claim="Alexey Pajitnov received nothing from $800 million earned from:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="invention of the mouse" /> 
+<odgovori choice="Tetris" correct="1"/>
+<odgovori choice="FAT system" />
+<odgovori choice="IP protocol" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="When he produced the first Apple, Wozniak worked for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Sun" /> 
+<odgovori choice="P&amp;G" />
+<odgovori choice="Mobil Oil" />
+<odgovori choice="HP" correct="1"/>
+</pitanje> 
+
+<pitanje> 
+<setup claim="Which US politician tried to take credit for creating the Internet?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="George W. Bush" /> 
+<odgovori choice="Al Gore" correct="1"/>
+<odgovori choice="Bill Clinton" />
+<odgovori choice="Newt Gingrich" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="The first laptop was produced in 1981 by:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Compaq" /> 
+<odgovori choice="Hewlett-Packard" />
+<odgovori choice="Epson" correct="1"/>
+<odgovori choice="IBM" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="How is text copied in the command mode of the vi-editor for Linux/Unix?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="cp" /> 
+<odgovori choice="yy" correct="1"/>
+<odgovori choice="Ctrl+C" />
+<odgovori choice="Ctrl+V" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="The first object-oriented programming language was:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Simula" correct="1"/> 
+<odgovori choice="C++" />
+<odgovori choice="Logo" />
+<odgovori choice="Java" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Which GIF version can contain animation?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="87" /> 
+<odgovori choice="87a" />
+<odgovori choice="89" />
+<odgovori choice="89a" correct="1"/>
+</pitanje> 
+
+<pitanje> 
+<setup claim="The Diffie-Hellman algorithm is used for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="compression" /> 
+<odgovori choice="encryption" correct="1"/>
+<odgovori choice="compilation" />
+<odgovori choice="recovering deleted data from magnetic media" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="The ISO-9660 standard refers to:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="floppy disk format" /> 
+<odgovori choice="CD-ROM" correct="1"/>
+<odgovori choice="parallel port" />
+<odgovori choice="serial port" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Which Microsoft product was developed under the codename O'Hare:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Mouse" /> 
+<odgovori choice="Office" />
+<odgovori choice="Plus!" correct="1"/>
+<odgovori choice="Word" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Which of the following are private (internal) IP addresses: (select 2)" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="check" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="10.113.5.89" correct="1"/> 
+<odgovori choice="191.151.50.1" /> 
+<odgovori choice="192.168.52.87" correct="1"/> 
+<odgovori choice="85.79.6.16" /> 
+<odgovori choice="5.15.128.60" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Typing the URL 'about:mozilla' in Netscape Navigator would return:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="a picture of the development team" /> 
+<odgovori choice="an excerpt from the Book of Mozilla" correct="1"/>
+<odgovori choice="an MPG from the film Godzilla" />
+<odgovori choice="a live stream from the Netscape Communications aquarium" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Which of the following IP addresses is NOT valid:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="192.168.0.5" /> 
+<odgovori choice="127.0.0.1" />
+<odgovori choice="10.10.10.10" />
+<odgovori choice="168.258.0.20" correct="1"/>
+</pitanje> 
+
+<pitanje> 
+<setup claim="If the subnet mask notation is /16, it corresponds to:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="255.0.0.0" /> 
+<odgovori choice="255.255.0.0" correct="1"/>
+<odgovori choice="255.255.255.0" />
+<odgovori choice="255.255.255.255" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Email reception uses POP3 servers. Which server is used for sending email?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="NTP" /> 
+<odgovori choice="POP2" />
+<odgovori choice="SMTP" correct="1"/>
+<odgovori choice="TFTP" />
+</pitanje> 
+
+</quiz>

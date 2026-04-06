@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<quiz>
+<globalSettings titleText="ADVANCED LEVEL" titleSize="24" />
+
+<pitanje>                                                                   
+<setup claim="If we typed 'CD WINDOWS', we are referring to a:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "normal"/>
+<img slika = "" />  
+<odgovori choice="relational path" />
+<odgovori choice="absolute path"  />
+<odgovori choice="relative path" correct="1"/>
+<odgovori choice="all of the above" />
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="If we typed 'CD C:\WINDOWS', we are referring to an:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "normal"/>
+<img slika = "" />  
+<odgovori choice="relational path" />
+<odgovori choice="absolute path" correct="1" />
+<odgovori choice="relative path" />
+<odgovori choice="all of the above" />
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="Which of the following are AMD processors: (select 2)" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="check" level = "normal"/>
+<img slika = "" />  
+<odgovori choice="Athlon" correct="1"/>
+<odgovori choice="Celeron"  />
+<odgovori choice="Pentium 4" />
+<odgovori choice="Sempron" correct="1"/>
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="Which of the following are Intel processors: (select 2)" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="check" level = "normal"/>
+<img slika = "" />  
+<odgovori choice="Athlon" />
+<odgovori choice="Celeron" correct="1" />
+<odgovori choice="Pentium 4" correct="1"/>
+<odgovori choice="Sempron" />
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="A mouse can be connected via which ports: (select 3)" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="check" level = "normal"/>
+<img slika = "slike/sl2.jpg" />  
+<odgovori choice="SATA" />
+<odgovori choice="Serial" correct="1"/>
+<odgovori choice="PS/2" correct="1"/>
+<odgovori choice="USB" correct="1"/>
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="Processor speed is most commonly expressed in:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "normal"/>
+<img slika = "slike/sl3.jpg" />  
+<odgovori choice="MB" />
+<odgovori choice="GB" />
+<odgovori choice="MHz / GHz" correct="1"/>
+<odgovori choice="Mb" />
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="The LPT port is most commonly used to connect a:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "normal"/>
+<img slika = "slike/sl13.jpg" />  
+<odgovori choice="keyboard" />
+<odgovori choice="mouse" />
+<odgovori choice="printer" correct="1"/>
+<odgovori choice="monitor" />
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="A set of electronic components integrated into one or more circuits is called a:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "normal"/>
+<img slika = "" />  
+<odgovori choice="chip" />
+<odgovori choice="EPROM" />
+<odgovori choice="chipset" correct="1"/>
+<odgovori choice="multiplex" />
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="A chipset usually consists of which two parts: (select 2)" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="check" level = "normal"/>
+<img slika = "" />  
+<odgovori choice="BUS" />
+<odgovori choice="CMOS" />
+<odgovori choice="Southbridge" correct="1"/>
+<odgovori choice="Northbridge" correct="1"/>
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="Which graphics card interfaces are available: (select 2)" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="check" level = "normal"/>
+<img slika = "slike/sl4.jpg" />  
+<odgovori choice="AGP" correct="1"/>
+<odgovori choice="PCI-Express" correct="1"/>
+<odgovori choice="USB" />
+<odgovori choice="SATA" />
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="A partition is:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "normal"/>
+<img slika = "" />  
+<odgovori choice="physical division of a disk" />
+<odgovori choice="logical division of a disk" correct="1"/>
+<odgovori choice="abstract division of a disk" />
+<odgovori choice="physical-logical division of a disk" />
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="Which types of monitors are you familiar with: (select 2)" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="check" level = "normal"/>
+<img slika = "slike/sl5.jpg" />  
+<odgovori choice="PIX" />
+<odgovori choice="LCD" correct="1"/>
+<odgovori choice="CRT" correct="1"/>
+<odgovori choice="NDD" />
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="Find the odd one out among file systems:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "normal"/>
+<img slika = "" />  
+<odgovori choice="FAT" />
+<odgovori choice="FPS" correct="1"/>
+<odgovori choice="NTFS" />
+<odgovori choice="EXT2" />
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="The 'cd' command in DOS means:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "normal"/>
+<img slika = "slike\sl1.jpg" />  
+<odgovori choice="Create Directory" />
+<odgovori choice="Change Directory" correct="1"/>
+<odgovori choice="Copy Directory" />
+<odgovori choice="Create Data" />
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="Which of the following 802.11 Wireless standards does not exist:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "normal"/>
+<img slika = "slike/sl6.jpg" />  
+<odgovori choice="a" />
+<odgovori choice="b" />
+<odgovori choice="c" correct="1"/>
+<odgovori choice="g" />
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="What is the aspect ratio of widescreen monitors: (select 2)" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="check" level = "normal"/>
+<img slika = "" />  
+<odgovori choice="4:3" />
+<odgovori choice="16:9" correct="1"/>
+<odgovori choice="16:10" correct="1"/>
+<odgovori choice="10:8" />
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="Which of the following are versions of Windows XP: (select 2)" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="check" level = "normal"/>
+<img slika = "slike/sl7.jpg" />  
+<odgovori choice="Basic" />
+<odgovori choice="Home" correct="1"/>
+<odgovori choice="Professional" correct="1"/>
+<odgovori choice="Ultimate" />
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="The abbreviation USB in informatics stands for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "normal"/>
+<img slika = "slike/sl8.jpg" />  
+<odgovori choice="Uninterruptible System Business" />
+<odgovori choice="Universal Serial Bus" correct="1"/>
+<odgovori choice="Universal System Bus" />
+<odgovori choice="USB is not an abbreviation" />
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="Which of the following terms does not relate to a Hard Disk:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "normal"/>
+<img slika = "slike/sl9.jpg" />  
+<odgovori choice="ATA" />
+<odgovori choice="SATA"/>
+<odgovori choice="SCSI" />
+<odgovori choice="BIOS" correct="1"/>
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="Which of the following Windows versions does not exist:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "normal"/>
+<img slika = "" />  
+<odgovori choice="95" />
+<odgovori choice="97" correct="1"/>
+<odgovori choice="98" />
+<odgovori choice="2000" />
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="ZIP-ing can be described as:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "normal"/>
+<img slika = "slike/sl10.jpg" />  
+<odgovori choice="packaging" />
+<odgovori choice="compressing" correct="1"/>
+<odgovori choice="backing up" />
+<odgovori choice="encrypting" />
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="Which technologies can be used to access the internet? (select 2)" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="check" level = "normal"/>
+<img slika = "" />  
+<odgovori choice="ADSL" correct="1"/>
+<odgovori choice="ISDN" correct="1"/>
+<odgovori choice="VLAN" />
+<odgovori choice=".NET" />
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="Which statements apply to Windows XP/Vista: (select 2)" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="check" level = "normal"/>
+<img slika = "" />  
+<odgovori choice="single task" />
+<odgovori choice="multi task" correct="1"/>
+<odgovori choice="single user" />
+<odgovori choice="multi user" correct="1"/>
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="TCO refers to:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "normal"/>
+<img slika = "slike/sl11.jpg" />  
+<odgovori choice="networking" />
+<odgovori choice="monitors" correct="1"/>
+<odgovori choice="graphics cards" />
+<odgovori choice="processors"/>
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="Which is the fastest of the following memories:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "normal"/>
+<img slika = "slike/sl12.jpg" />  
+<odgovori choice="HDD" />
+<odgovori choice="RAM" />
+<odgovori choice="L2 cache" />
+<odgovori choice="L1 cache" correct="1"/>
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="Which component can a computer work without:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "normal"/>
+<img slika = "" />  
+<odgovori choice="processor" />
+<odgovori choice="graphics card" />
+<odgovori choice="RAM memory" />
+<odgovori choice="hard disk" correct="1"/>
+<odgovori choice="motherboard"/>
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="The maximum theoretical speed of the USB 2.0 standard is:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "normal"/>
+<img slika = "" />  
+<odgovori choice="12 Mbps" />
+<odgovori choice="120 Mbps" />
+<odgovori choice="480 Mbps" correct="1"/>
+<odgovori choice="600 Mbps" />
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="Hard disks can have the following speeds: (select 2)" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="check" level = "normal"/>
+<img slika = "" />  
+<odgovori choice="3300 rpm" />
+<odgovori choice="6600 rpm" />
+<odgovori choice="5400 rpm" correct="1"/>
+<odgovori choice="7200 rpm" correct="1"/>
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="If we are reading an e-book, it is most commonly which type of file:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "normal"/>
+<img slika = "" />  
+<odgovori choice="JPG" />
+<odgovori choice="MP3" />
+<odgovori choice="CDR"/>
+<odgovori choice="PDF" correct="1"/>
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="Which of the following programming languages is intended for working with databases:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "normal"/>
+<img slika = "" />  
+<odgovori choice="Basic" />
+<odgovori choice="C++" />
+<odgovori choice="SQL" correct="1"/>
+<odgovori choice="Java"/>
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="Which of the following is the best response time for an LCD monitor:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "normal"/>
+<img slika = "" />  
+<odgovori choice="12 ms" />
+<odgovori choice="8 ms" />
+<odgovori choice="5 ms" />
+<odgovori choice="2 ms"  correct="1"/>
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="The abbreviation for the positioning system is:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "normal"/>
+<img slika = "" />  
+<odgovori choice="GPRS" />
+<odgovori choice="GPS" correct="1" />
+<odgovori choice="EDGE" />
+<odgovori choice="GSM"/>
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="Which of the following are web browsers: (select 2)" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="check" level = "normal"/>
+<img slika = "" />  
+<odgovori choice="Mozilla Thunderbird" />
+<odgovori choice="Mozilla Firefox"  correct="1"/>
+<odgovori choice="uTorrent" />
+<odgovori choice="Opera" correct="1"/>
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="The FORMAT command is used for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "normal"/>
+<img slika = "" />  
+<odgovori choice="formatting floppy disks" />
+<odgovori choice="formatting hard disks"  />
+<odgovori choice="formatting USB sticks" />
+<odgovori choice="all of the above" correct="1"/>
+</pitanje>
+
+<pitanje>                                                                   
+<setup claim="If we are in A:\ it means we are referring to which device:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "normal"/>
+<img slika = "" />  
+<odgovori choice="floppy" correct="1" />
+<odgovori choice="hard disk" />
+<odgovori choice="CD-ROM" />
+<odgovori choice="DVD-ROM"/>
+</pitanje>
+
+</quiz>

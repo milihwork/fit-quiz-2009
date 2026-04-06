@@ -1,0 +1,828 @@
+<?xml version="1.0" encoding="windows-1250"?>
+<quiz>
+<globalSettings titleText="EXPERT NIVO" titleSize="24" />
+
+<pitanje> 
+<setup claim="Standardni port preko kojeg ide HTTP je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" />
+<odgovori choice="21" />
+<odgovori choice="80" correct="1" /> 
+<odgovori choice="135" /> 
+<odgovori choice="443" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Pagefile sluzi za:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" />
+<odgovori choice="virtualnu memoriju" correct="1" />
+<odgovori choice="file system" /> 
+<odgovori choice="pokretanje windowsa" /> 
+<odgovori choice="gasenje windowsa" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Ako na Linux-u upisemo chmod 007 file.txt, to znaci:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" />
+<odgovori choice="-|rwx|rwx|rwx"  />
+<odgovori choice="-|rwx|---|rwx" /> 
+<odgovori choice="-|---|---|rwx" correct="1"/> 
+<odgovori choice="chmod 007 nije validna komanda" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koji se od sljedecih termina ne odnosi na bezino umrezavanje?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" />
+<odgovori choice="HomePlug" correct="1" />
+<odgovori choice="IR " /> 
+<odgovori choice="802.11g" /> 
+<odgovori choice="Bluetooth" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koliki su maksimalni kapacitet imale sad vec prastare diskete formata 5.25 inca?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="360 kB" /> 
+<odgovori choice="720 kB" /> 
+<odgovori choice="1.20 MB" correct="1" />
+<odgovori choice="1.44 MB" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Od koliko se (koraka) sastoji cjevovod Pentiuma 4E na 3,4 GHz?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="31" correct="1" />
+<odgovori choice="20" /> 
+<odgovori choice="24" /> 
+<odgovori choice="12" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koji od sljedeih termina NE oznacava tip baterije? " W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="litij-polimerska" /> 
+<odgovori choice="nikal metal-hibridna" /> 
+<odgovori choice="grafit-feroksidna" correct="1" />
+<odgovori choice="litij-ionska " /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Sta je steganografija?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="koritenje kvadratne mehanike za prijenos sifriranih poruka unutar fotografija" /> 
+<odgovori choice="koritenje (rekurzivne) ili visestruke enkripcije na jednoj poruci " /> 
+<odgovori choice="skrivanje tajne poruke unutar druge poruke ili datoteke" correct="1" />
+<odgovori choice="napredna stenografska tehnika namijenjena koristenju na raunalu " /> 
+</pitanje> 
+
+
+<pitanje> 
+<setup claim="Na kojem sloju (layeru) radi router?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Layer 1" />
+<odgovori choice="Layer 2" /> 
+<odgovori choice="Layer 3" correct="1" /> 
+<odgovori choice="Layer 4" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koju ekstenziju necete sresti na DVD Video disku?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="MPG" correct="1" />
+<odgovori choice="IFO " /> 
+<odgovori choice="VOB" /> 
+<odgovori choice="BUP" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Sto se stavlja izmedju procesora i hladnjaka? " W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="termalna pasta" correct="1" />
+<odgovori choice="staklena vuna " /> 
+<odgovori choice="vodljiva plocica" /> 
+<odgovori choice="bakrena oplata" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Sta radi MAME? " W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" />
+<odgovori choice="to je hakerski alat za razvijanje trojanaca" /> 
+<odgovori choice="omoguuje igranje starih arkadnih igara na PC-u" correct="1" />
+<odgovori choice="upravlja Windows servisima koji se izvrsavaju u pozadini  " /> 
+<odgovori choice="regulira potrosnju baterije u prijenosnim raunarima" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="BitTorrent je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="enkripcijski standard" /> 
+<odgovori choice="alternativni GUI za Linux" /> 
+<odgovori choice="spanjolski detektiv iz filmova, u raunarskom izdanju" /> 
+<odgovori choice="peer2peer protokol" correct="1" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koliko piksela ima flat monitor rezolucije 1.280x1.024?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="728.110" /> 
+<odgovori choice="1,310.720" correct="1" />
+<odgovori choice="1,920.000" /> 
+<odgovori choice="2,560.000" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koji je Intelov procesor prvi implementirao AMD-ove 64-bitne ekstenzije?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" />
+<odgovori choice="Xeon" correct="1" />
+<odgovori choice="Pentium 4" /> 
+<odgovori choice="Centrino" /> 
+<odgovori choice="i960" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koji je radni naziv Microsoftovog operativnog sistema Windows (nakon verzije XP)?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" />
+<odgovori choice="Longhorn" correct="1" />
+<odgovori choice="Bullhorn" /> 
+<odgovori choice="Jaegerhorn" /> 
+<odgovori choice="Leghorn" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="RAID 0 tehnicki nije RAID jer mu nedostaje:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="cetiri diska u svakom polju" /> 
+<odgovori choice="kontrola integriteta podataka" /> 
+<odgovori choice="redundancija" correct="1" />
+<odgovori choice="CRC provjera" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Nastavite niz: QWE, ASD..." W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="YXC" correct="1" />
+<odgovori choice="USB" /> 
+<odgovori choice="DDR" /> 
+<odgovori choice="WSX" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Sta od sljedeeg nije standard za kompresiju videa?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" />
+<odgovori choice="DivX" /> 
+<odgovori choice="H.264" /> 
+<odgovori choice="AVI" correct="1" />
+<odgovori choice="XviD" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Pod oznakom RMS se kod zvucnih sistema krije:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="kontinuirana izlazna snaga" correct="1" />
+<odgovori choice="broj vata po kanalu" /> 
+<odgovori choice="otpor u omima" /> 
+<odgovori choice="jacina zvuka koja se moze postici prije nego nastupi ostecenje sistema" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="U kojem je institutu razvijen MP3 standard?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Bell Labs" /> 
+<odgovori choice="Fraunhofer" correct="1" />
+<odgovori choice="Siemens Integritete Schaltungen" /> 
+<odgovori choice="Sound International " /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koji broj je najblizi kapacitetu standardnog DVD-9 DVD Video diska?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="4,7 GB" /> 
+<odgovori choice="8,5 GB" /> 
+<odgovori choice="9,4 GB" correct="1" />
+<odgovori choice="12,32 GB" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koji termin oznacava arhitekturu Intelovih Pentiuma 4?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" />
+<odgovori choice="P6" /> 
+<odgovori choice="P7" correct="1" />
+<odgovori choice="NetBurst" /> 
+<odgovori choice="HyperThreading" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Kriptografija koristenjem javnog kljuca poznata je i pod nazivom: " W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="simetrina kriptografija" /> 
+<odgovori choice="koncentrina kriptografija" /> 
+<odgovori choice="javna kriptografija" /> 
+<odgovori choice="asimetrina kriptografija" correct="1" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Sto vrijedi za Windows XP Professional 32bit: (odabrati 2)" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="check" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="maksimalno 2 fizicka procesora" correct="1"/> 
+<odgovori choice="maksimalno 4 fizicka procesora" /> 
+<odgovori choice="maksimlano 4 GB RAM-a (teoretski)"  correct="1"/> 
+<odgovori choice="maksimlano 8 GB RAM-a (teoretski)" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koliko zica prenosi signal u Ethernet kabelu?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="tri para" /> 
+<odgovori choice="cetri zice" correct="1" />
+<odgovori choice="tri zice" /> 
+<odgovori choice="cetiri para" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Zato je bitna sto veca propusnost izmedju south bridgea i north bridgea na maticnoj ploci?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" />
+<odgovori choice="zbog podrske ulazno-izlaznim uredjajima prikljucenim na south bridge" correct="1" />
+<odgovori choice="da bi se smanjila latencija prometa memorijskom sabirnicom" /> 
+<odgovori choice="zbog eliminacije uskog grla za performanse optickih diskova" /> 
+<odgovori choice="zbog podrske aplikacijama sljedece generacije koje zahtijevaju nisku latenciju (npr. Voice over IP)" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Laseri u Blue-Ray DVD snimaima imaju valnu duljinu koje svjetlosti:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" />
+<odgovori choice="crvene" /> 
+<odgovori choice="infracrvene" /> 
+<odgovori choice="plavoljubicaste" correct="1" />
+<odgovori choice="plave" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Na sto se odnosi pojam (Matrix) u Intelovim cipsetima Alderwood i Grantsdale?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="na RAID protokol koji omoguuje kombinaciju RAID-a 0 i RAID-a 1 na dva diska" correct="1" />
+<odgovori choice="na ucinkovitiji nacin praznjenja beffera (međuspremnika) " /> 
+<odgovori choice="na marketinski ugovor koji je Intel sklopio s bracom Wachowski za njihov sljedeci film" /> 
+<odgovori choice="brzi nacin sinhronizacije podataka izmedju brzih PCI Express interfejsa i memorijskog kontrolera" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Sta je gigabajt?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="10.242 bajta" /> 
+<odgovori choice="1.099.511.627.776 bajta" /> 
+<odgovori choice="1.124.511.627.776 bajta" /> 
+<odgovori choice="1.073.741.824 bajta" correct="1" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koji medij koristi ATRAC kompresiju zvuka?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Audio CD" /> 
+<odgovori choice="DVD-video" /> 
+<odgovori choice="DAT" /> 
+<odgovori choice="MiniDisc" correct="1" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koliki je L2 cache Athlona 64 3000+?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="128 kB" /> 
+<odgovori choice="256 kB" /> 
+<odgovori choice="512 kB" correct="1" />
+<odgovori choice="1024 kB" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Sto od navedenog NE spada u karakterisitike objektno orijentiranih programskih jezika?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="polimorfizam" /> 
+<odgovori choice="bifurkacija" correct="1" />
+<odgovori choice="enkapsulacija" /> 
+<odgovori choice="nasljedjivanje" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koliko svaki bit uzoraka pri digitalizaciji signala dodaje dinamici?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="1 dB" /> 
+<odgovori choice="dB" /> 
+<odgovori choice="6 dB" correct="1" />
+<odgovori choice="10 dB" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koji cipset ne podrava dual-channel memoriju?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="VIA PT880" /> 
+<odgovori choice="Intel 865G" /> 
+<odgovori choice="Intel 840" /> 
+<odgovori choice="Intel 815" correct="1" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Kojom je bojom najcesce oznacena zica uzemljenja u konektoru napajanja?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="plavom" /> 
+<odgovori choice="crvenom" /> 
+<odgovori choice="zelenom" /> 
+<odgovori choice="crnom" correct="1" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koja firma ne posjeduje licencu za proizvodnju cipseta za Pentiume 4? " W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="nVidia" correct="1" />
+<odgovori choice="ATI" /> 
+<odgovori choice="SiS" /> 
+<odgovori choice="VIA" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koji socket ne podrava AMD-ove procesore?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Socket 939" /> 
+<odgovori choice="Socket 704" correct="1" />
+<odgovori choice="Socket 754" /> 
+<odgovori choice="Socket 940" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Tko je proizvodjac grafickog akceleratora u konzoli Xbox?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="ATI" /> 
+<odgovori choice="Trident" /> 
+<odgovori choice="Intel" /> 
+<odgovori choice="nVidia" correct="1" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Sta u audiotehnici predstavlja kratica XLR?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Extremely Low Resistance" correct="1" />
+<odgovori choice="Extended Link Ray" /> 
+<odgovori choice="Extrusion Left  Right" /> 
+<odgovori choice="Extremely Loud Relley" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koja od sljedecih igara nema mreznu komponentu? " W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Splinter Cell: Pandora Tomorrow" /> 
+<odgovori choice="Warcraft III" />
+<odgovori choice="Morrowind" correct="1" />
+<odgovori choice="Il2 Sturmovik" />
+</pitanje>
+
+<pitanje> 
+<setup claim="SCSI interfejs zapravo znaci?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="nema znacenje" /> 
+<odgovori choice="System Communication Standard Interconnection" />
+<odgovori choice="Small Computer System Interface" correct="1"/>
+<odgovori choice="Software Computer for Super Internet" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="3Com oznacuje:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Computer - commuting comunity" /> 
+<odgovori choice="Communication computers Corporation" />
+<odgovori choice="Computers communication compatibility" correct="1"/>
+<odgovori choice="Computer calls company" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Sta znaci kratica AMD?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="nema znacenje" /> 
+<odgovori choice="Automated Micro Dimension" />
+<odgovori choice="Advanced Motor Down " />
+<odgovori choice="Advanced Micro Devices" correct="1"/>
+</pitanje> 
+
+<pitanje> 
+<setup claim="Kratica GW u GW-Basic znaci:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="GeoWorks" /> 
+<odgovori choice="Generic Working" />
+<odgovori choice="Gee Whiz" correct="1"/>
+<odgovori choice="Gradient Waves" />
+</pitanje> 
+
+
+<pitanje> 
+<setup claim="Koliko je RAM i ROM memorije imao prvi TRS-80 racunar?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="4K" correct="1"/> 
+<odgovori choice="8K" />
+<odgovori choice="16K" />
+<odgovori choice="64K" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koliko je linija teksta Commodore VIC-20 prikazivao na ekranu:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="18" /> 
+<odgovori choice="20" />
+<odgovori choice="22" correct="1"/>
+<odgovori choice="24" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="IBM je proizvodio i floppy diskove. Kojeg su promjera bili njihovi prvi floppy diskovi:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="5" /> 
+<odgovori choice="8" correct="1"/>
+<odgovori choice="12" />
+<odgovori choice="16" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Kojeg autora vezemo uz igre Civilization, F-19 Stealth Fighter i MiG Alley Ace, Doom III?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="John Carmack" correct="1"/> 
+<odgovori choice="Sid Meier" />
+<odgovori choice="Peter Molyneux" />
+<odgovori choice="John Romero" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Na koji Iomegin proizvod stane tacno 100 MB podataka? " W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Jazz" /> 
+<odgovori choice="Zip" correct="1"/>
+<odgovori choice="Bernoulli " />
+<odgovori choice="Hard drive" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Jedno od prvih persolanih racunara iz sredine sedamdesetih ime je dobilo po mjestu iz Zvjezdanih staza. To je bio:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="IMSAI" /> 
+<odgovori choice="SOL" />
+<odgovori choice="Altair 8800" correct="1"/>
+<odgovori choice="Apple II" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="1994. g. najucestaliji OS za PC bio je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="CPM" /> 
+<odgovori choice="Windows 3.1x" />
+<odgovori choice="DOS" correct="1"/>
+<odgovori choice="Linux" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Krajem 1996 godine ova je firma pustila u prodaju prvi 3D ubrzivacki cip:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Rendition" /> 
+<odgovori choice="Diamond" />
+<odgovori choice="Intel" />
+<odgovori choice="3dfx" correct="1"/>
+</pitanje> 
+
+<pitanje> 
+<setup claim="Pod kojim se imenom krije jezgra Netscapeovog Navigatora 5.0?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Gricko" /> 
+<odgovori choice="Gecko" correct="1"/>
+<odgovori choice="Tunderbird " />
+<odgovori choice="Firefox" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koja od kratica nije format datoteke?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="JPEG" /> 
+<odgovori choice="MPEG" />
+<odgovori choice="DPEG" correct="1"/>
+<odgovori choice="TIFF" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koje je godine IBM izdao prvu verziju DOS-a za osobna racunala? " W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="1980" /> 
+<odgovori choice="1981" correct="1"/>
+<odgovori choice="1982" />
+<odgovori choice="1983" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koju je od poznatih Internet trazilica osmislio i izradio Digital:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Alta Vista" correct="1"/> 
+<odgovori choice="Google" />
+<odgovori choice="Yahoo!" />
+<odgovori choice="BigFoot" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koja je kompanije 1948. patentirala tranzistor:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="IBM" /> 
+<odgovori choice="Bell Labs" correct="1"/>
+<odgovori choice="Sun " />
+<odgovori choice="MIT" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Web site dostupan samo unutar određene organizacije zove se:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="LAN " /> 
+<odgovori choice="Ethernet" />
+<odgovori choice="Intranet" correct="1"/>
+<odgovori choice="Extranet " />
+</pitanje> 
+
+<pitanje> 
+<setup claim="MS Internet Explorer 1.0 za MS napravio je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Netscape " /> 
+<odgovori choice="Spyglass" correct="1"/>
+<odgovori choice="Oracle " />
+<odgovori choice="NCSA" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koji je od navedenih tekstnih procesora najstariji:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="MS Word" /> 
+<odgovori choice="WordStar" correct="1"/>
+<odgovori choice="WordPerfect" />
+<odgovori choice="Joe " />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Prvi IBM-ov PC imao je tvrdi disk od:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="1.44 MB" /> 
+<odgovori choice="5 MB" />
+<odgovori choice="10 MB" correct="1"/>
+<odgovori choice="40 MB
+" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Dio robota koji je zaduzen za njegovo pokretanje zove se:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="akutator" correct="1"/> 
+<odgovori choice="servo" />
+<odgovori choice="motor" />
+<odgovori choice="pokretac" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="U kakvom je uređaju Sunova Java prvi put bila upotrijebljena:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="u kalkulatoru" /> 
+<odgovori choice="u daljinskom upravljacu" correct="1"/>
+<odgovori choice="u PDA-u" />
+<odgovori choice="u mobitelu" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koje se godine pojavio prvi ISP:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="1991." /> 
+<odgovori choice="1993." correct="1"/>
+<odgovori choice="1995." />
+<odgovori choice="1997." />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Tko je 1998. za 9,3 milijarde dolara kupio Digital:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Compaq" correct="1"/> 
+<odgovori choice="E-machines" />
+<odgovori choice="Hewlett - Packard" />
+<odgovori choice="Apple" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koliko pinova mora imati MIDI uticnica?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="5" correct="1"/> 
+<odgovori choice="7" />
+<odgovori choice="11" />
+<odgovori choice="15" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koja je internetska domena Antartike?" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice=".aa" /> 
+<odgovori choice=".aq" correct="1"/>
+<odgovori choice=".an" />
+<odgovori choice=".ax" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Bill Gates je momacku vecer proslavio:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="na Havajima" correct="1"/> 
+<odgovori choice="na vrhu Empire State Buildinga" />
+<odgovori choice="u Grand Canyonu" />
+<odgovori choice="na Kineskom zidu" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="IP brojevi sada su dugi 32 bita. Koliki ce biti u iducoj generaciji IP v6:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="64" /> 
+<odgovori choice="128" correct="1"/>
+<odgovori choice="256" />
+<odgovori choice="512" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Radni naziv Windowsa 95 bio je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="New York" /> 
+<odgovori choice="Windows 4" />
+<odgovori choice="Dallas" correct="1"/>
+<odgovori choice="Chicago" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koja od navedenih nije vrsta tastature:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="membranska" /> 
+<odgovori choice="pico" correct="1"/>
+<odgovori choice="chicklet" />
+<odgovori choice="ergonomska" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koje ime povezuje dBase, Paradox, C++ i Delphi:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Hewlett Packard" /> 
+<odgovori choice="Borland" correct="1"/>
+<odgovori choice="Microsoft " />
+<odgovori choice="Adobe" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Prethodnik C jezika bio je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="BASIC" /> 
+<odgovori choice="Pascal" />
+<odgovori choice="B" correct="1"/>
+<odgovori choice="C++" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Prvi graficki korisnicki interfejs (GUI) proizveo je tijekom 70-ih:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Xerox" correct="1"/> 
+<odgovori choice="Microsoft " />
+<odgovori choice="Atari" />
+<odgovori choice="Apple" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koji od navedenih nije HTML tag:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="&lt;td&gt;" /> 
+<odgovori choice="&lt;tr&gt;" />
+<odgovori choice="&lt;dd&gt;" />
+<odgovori choice="&lt;ddo&gt;" correct="1"/>
+</pitanje> 
+
+<pitanje> 
+<setup claim="Aleksej Pajitov nije dobio nista od zarađenih 800 milijuna dolara za:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="izum misa" /> 
+<odgovori choice="Tetris" correct="1"/>
+<odgovori choice="FAT sistem" />
+<odgovori choice="IP protokol" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Kad je proizveo prvi Apple, Wozniak je radio za:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Sun" /> 
+<odgovori choice="P&amp;G" />
+<odgovori choice="Mobil Oil" />
+<odgovori choice="HP" correct="1"/>
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koji je americki politicar pokusao sebi pripisati uvodjenje Interneta:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="George W. Bush" /> 
+<odgovori choice="Al Gore" correct="1"/>
+<odgovori choice="Bill Clinton" />
+<odgovori choice="Newt Gingrich" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Prvi laptop 1981. proizveo je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Compaq" /> 
+<odgovori choice="Hewlett - Packard" />
+<odgovori choice="Epson" correct="1"/>
+<odgovori choice="IBM" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Kako se u komandnom modu vi-editora za Linux/Unix kopira tekst:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="cp" /> 
+<odgovori choice="yy" correct="1"/>
+<odgovori choice="Ctrl+C " />
+<odgovori choice="Ctrl+V" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Prvi objektno orijentirani programski jezik bio je: " W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Emula" correct="1"/> 
+<odgovori choice="C++ " />
+<odgovori choice="Logo" />
+<odgovori choice="Java" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koja verzija GIF-a moze sadrzavati animaciju:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="87" /> 
+<odgovori choice="87a" />
+<odgovori choice="89" />
+<odgovori choice="89a" correct="1"/>
+</pitanje> 
+
+<pitanje> 
+<setup claim="Diffie-Hellmanov algoritam koristi se za:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="kompresiju" /> 
+<odgovori choice="enkripciju " correct="1"/>
+<odgovori choice="prevođenje" />
+<odgovori choice="spasavanje obrisanih podataka s magnetskih medija" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Standard ISO-9660 odnosi se na: " W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="format diskete" /> 
+<odgovori choice="CD-ROM" correct="1"/>
+<odgovori choice="paralelni port" />
+<odgovori choice="serijski port" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koji se Microsoftov proizvod razvijao pod kodnim imenom O'Hare:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="Mis" /> 
+<odgovori choice="Office" />
+<odgovori choice="Plus" correct="1"/>
+<odgovori choice="Word " />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koje su od navedenih privatne(interne) IP adrese: (odabrati 2)" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="check" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="10.113.5.89" correct="1"/> 
+<odgovori choice="191.151.50.1" /> 
+<odgovori choice="192.168.52.87" correct="1"/> 
+<odgovori choice="85.79.6.16" /> 
+<odgovori choice="5.15.128.60" /> 
+</pitanje> 
+
+<pitanje> 
+<setup claim="Upisivanjem URL-a &quot;about:mozilla&quot;, u Netscape Navigatoru dobit cete:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="sliku razvojnog tima" /> 
+<odgovori choice="ulomak iz knjige o Mozilli" correct="1"/>
+<odgovori choice="mpeg iz filma Godzilla  " />
+<odgovori choice="live stream iz Netscape Communications akvarija" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Koja od navedenih IP adresa nije validna:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="192.168.0.5" /> 
+<odgovori choice="127.0.0.1" />
+<odgovori choice="10.10.10.10" />
+<odgovori choice="168.258.0.20" correct="1"/>
+</pitanje> 
+
+<pitanje> 
+<setup claim="Ako je oznaka subnet maske /16, tada govorimo o izrazu:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="255.0.0.0" /> 
+<odgovori choice="255.255.0.0" correct="1"/>
+<odgovori choice="255.255.255.0  " />
+<odgovori choice="255.255.255.255" />
+</pitanje> 
+
+<pitanje> 
+<setup claim="Prijem e-poste ide preko POP3 servera. Koji je server za slanje e-poste? " W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "expert" />
+<img slika = "" /> 
+<odgovori choice="NTP" /> 
+<odgovori choice="POP2" />
+<odgovori choice="SMTP" correct="1"/>
+<odgovori choice="TFTP" />
+</pitanje> 
+
+</quiz> 

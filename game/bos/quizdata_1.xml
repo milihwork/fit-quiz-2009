@@ -1,0 +1,954 @@
+<?xml version="1.0" encoding="utf-8"?>
+<quiz>
+<globalSettings titleText="POCETNICKI NIVO" titleSize="24" />
+
+<pitanje>                                                                   
+<setup claim="Podatak je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Poruka koja se prenosi od posiljaoca do primaoca." />
+<odgovori choice="Zapis o nekoj pojavi, atributu pojave i vrijednosti pojave." />
+<odgovori choice="Zapis o nekoj pojavi na osnovu koje se poduzimaju neke akcije." correct="1" />
+<odgovori choice="Neka informacija." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Monitor je uredjaj za:? (odabrati 2)" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="check" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Izlazni uredjaj." correct="1" />
+<odgovori choice="Memorisanje podataka." />
+<odgovori choice="Obradu podataka." />
+<odgovori choice="Prikaz obradjenih podataka." correct="1"/>
+</pitanje>
+
+<pitanje> 
+<setup claim="Informatika je nauka koja se bavi:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Prikupljanjem podataka." />
+<odgovori choice="Prikupljanjem i obradom podataka." />
+<odgovori choice="Prikupljanjem, obradom i prosljedjivanjem informacija." correct="1" />
+<odgovori choice="Prikupljanjem, obradom i slanjem poruka." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Prva masina za racunanje je bila:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Diferencijalna masina." />
+<odgovori choice="Univac." />
+<odgovori choice="Eniac." />
+<odgovori choice="Abacus." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Prva racunska masina je bila:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Paskalova masina." correct="1" />
+<odgovori choice="Diferencijalna masina." />
+<odgovori choice="Analiticka masina." />
+<odgovori choice="Abacus." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Prva masina za racunanje koja je imala sve osobine racunara je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Paskalova masina." />
+<odgovori choice="Diferencijalna masina." />
+<odgovori choice="Analiticka masina." correct="1" />
+<odgovori choice="Univac." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Prvi elektronski racunar je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Mark I." />
+<odgovori choice="Abacus." />
+<odgovori choice="Eniac." correct="1" />
+<odgovori choice="Univac." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Prvi komercijalni racunar je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Univac." correct="1" />
+<odgovori choice="Eniac." />
+<odgovori choice="Abacus." />
+<odgovori choice="Mark I." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Integrisano kolo je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Elektronska cijev." />
+<odgovori choice="Relej." />
+<odgovori choice="Tranzistori grupisani na jednoj podlozi." correct="1" />
+<odgovori choice="Busena kartica." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Prva generacija racunara je zasnovana na:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Tranzistorima." />
+<odgovori choice="Elektronskim cijevima." correct="1" />
+<odgovori choice="Integrisanim kolima." />
+<odgovori choice="Cipovima." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Druga generacija racunara je zasnovana na:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Tranzistorima." correct="1" />
+<odgovori choice="Elektronskim cijevima." />
+<odgovori choice="Mehanickim karticama." />
+<odgovori choice="Busenim karticama." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Treca generacija racunara je zasnovana na:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Tranzistorima." />
+<odgovori choice="LSI integrisanim kolima." correct="1" />
+<odgovori choice="VLSI integrisanim kolima." />
+<odgovori choice="Umjetnoj inteligenciji." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Cetvrta generacija racunara je zasnovana na:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Elektronskim cijevima." />
+<odgovori choice="Tranzistorima." />
+<odgovori choice="LSI integrisanim kolima." />
+<odgovori choice="VLSI integrisanim kolima." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Sta je racunar:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Uredjaj koji, na osnovu podataka, rjesava neki problem." correct="1" />
+<odgovori choice="Uredjaj koji sluzi samo za igranje." />
+<odgovori choice="Uredjaj koji sluzi samo za pisanje teksta." />
+<odgovori choice="Uredjaj koji sluzi samo za razne matematicke proracune." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Princip rada racunara zasniva se na:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Unosu i obradi podataka." />
+<odgovori choice="Obradi podataka." />
+<odgovori choice="Unosu, obradi i prosljedjivanju podataka." correct="1" />
+<odgovori choice="Prosljedjivanju podataka." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Karakterisitika racunara je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Brzopletost." />
+<odgovori choice="Tacnost." correct="1" />
+<odgovori choice="Zamor." />
+<odgovori choice="Zaboravnost." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Karakteristika racunara je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Ogranicenost ponavljanja operacija." />
+<odgovori choice="Neogranicenost ponavljanja operacija." correct="1" />
+<odgovori choice="Neprilagodljivost." />
+<odgovori choice="Subjektivnost." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Osnovni dijelovi racunara su:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Monitor, centralna jedinica, tastatura." correct="1" />
+<odgovori choice="Monitor, stampac, mis." />
+<odgovori choice="Ploter, skener i modem." />
+<odgovori choice="Centralna jedinica i monitor." />
+</pitanje>
+
+<pitanje> 
+<setup claim="U kucistu centralne jedinice se nalaze:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Procesor, mis, ekran i zvucnik." />
+<odgovori choice="Procesor, memorije, tastatura i disk." />
+<odgovori choice="Modem, ploter i procesor." />
+<odgovori choice="Procesor, memorija, disk, disketna jedinica, zvucnik." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Monitor je uredjaj za:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Unos podataka." />
+<odgovori choice="Memorisanje podataka." />
+<odgovori choice="Obradu podataka." />
+<odgovori choice="Prikaz obradjenih podataka." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Kursor je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Osoba koja pohadja neki kurs." />
+<odgovori choice="Dugme za podesavanje osvjeteljenja na monitoru." />
+<odgovori choice="Pokazivac mjesta ispisa znaka na ekranu." correct="1" />
+<odgovori choice="Prekidac za ukljucenje monitora." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Taster Caps Lock sluzi za:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Zakljucavanje tastature." />
+<odgovori choice="Ispis velikog slova." />
+<odgovori choice="Pisanje samo velikih slova." correct="1" />
+<odgovori choice="Pisanje samo malih slova." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Taster Shift sluzi za:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Zakljucavanje tastature." />
+<odgovori choice="Pisanje samo malih slova." />
+<odgovori choice="Pisanje samo velikih slova." />
+<odgovori choice="Ispis velikog slova." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Taster Enter sluzi za:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Unos podataka u racunar." />
+<odgovori choice="Ispis velikih slova." />
+<odgovori choice="Oznaka kraja komande." correct="1" />
+<odgovori choice="Stampanje podataka na printer." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Taster Enter sluzi za:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Ispis specijalnih znakova." />
+<odgovori choice="Prelazak u novi red." correct="1" />
+<odgovori choice="Brisanje teksta." />
+<odgovori choice="Kopiranje teksta." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Taster BackSpace sluzi za:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Ispravljanje teksta, tako sto brise jedno slovo lijevo." correct="1" />
+<odgovori choice="Brisanje jedne linije teksta." />
+<odgovori choice="Ubacivanje teksta." />
+<odgovori choice="Ponistenje prethodne komande." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Taster Escape (ESC) sluzi za:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+*<odgovori choice="Trenutni prekid programa." correct="1" />
+<odgovori choice="Izlazak iz Windows programa." />
+<odgovori choice="Brisanje rijeci." />
+<odgovori choice="Ubacivanje teksta." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Taster Space sluzi za:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Brisanje slova ispred kursora." />
+<odgovori choice="Ubacivanje praznog prostora ispred kursora." correct="1" />
+<odgovori choice="Ubacivanje odredjenog slova iza kursora." />
+<odgovori choice="Brisanje dijela teksta." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Taster Delete sluzi za:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Brisanje linije teksta." />
+<odgovori choice="Brisanje rijeci." />
+<odgovori choice="Brisanje slova desno od kursora." correct="1" />
+<odgovori choice="Brisanje slova lijevo od kursora." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Taster F2 sluzi za:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Izracunavanje matematickih funkcija sa dvije nepoznate." />
+<odgovori choice="Pridruzivanje tom tasteru nekih funkcija." correct="1" />
+<odgovori choice="Pokretanje programa Help." />
+<odgovori choice="Nema neke funkcije." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Taster End sluzi za:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Prestanak rada sa racunarom." />
+<odgovori choice="Izlaz iz programa Windows." />
+<odgovori choice="Postavljanje kursora na kraj reda (ekrana)." correct="1" />
+<odgovori choice="Pokretanje kursora u raznim pravcima." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Taster NumLock sluzi za:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Pretvaranje numerickog dijela tastature u mali kalkulator." correct="1" />
+<odgovori choice="Pomjeranje kursora na pocetak teksta." />
+<odgovori choice="Pomjeranje teksta za jednu stranicu gore." />
+<odgovori choice="Pomjeranje kursora za jednu stranicu dolje." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Taster / sluzi za:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Oznacavanje glavnog direktorija." />
+<odgovori choice="Oznacavanje Mnozenje." />
+<odgovori choice="Oznacavanje dijeljenja." correct="1" />
+<odgovori choice="Upisivanje napomena u programu." />
+</pitanje>
+
+
+<pitanje> 
+<setup claim="Taster Line Feed na stampacu sluzi za:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Pomjeranje za jednu stranicu." />
+<odgovori choice="Pomjeranje na kraj stranice." />
+<odgovori choice="Pomjeranje za jedan red." correct="1" />
+<odgovori choice="Pomjeranje na pocetak stranice." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Najvecu buku pri radu prave:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Laserski stampaci." />
+<odgovori choice="Matricni stampaci." correct="1" />
+<odgovori choice="Ink-jet stampaci." />
+<odgovori choice="Ploteri." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Nije ulazna jedinica:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Tastatura." />
+<odgovori choice="Mis." />
+<odgovori choice="Disketa." />
+<odgovori choice="Ploter." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Nije ulazna jedinica:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Mis." />
+<odgovori choice="Komandna palica." />
+<odgovori choice="Tablet." />
+<odgovori choice="Svjetlosni indikator." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Bajt (eng. byte) je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Zapis broja u heksadecimalnom sistemu." />
+<odgovori choice="Binarna cifra." />
+<odgovori choice="Jedinica mjere velicine 8 bita." correct="1" />
+<odgovori choice="Jedinica mjere od dva bita." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Najmanja jedinica mjere memorije je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Bajt." />
+<odgovori choice="Bit." correct="1" />
+<odgovori choice="Kilobajt." />
+<odgovori choice="Megabajt." />
+</pitanje>
+
+<pitanje> 
+<setup claim="ASCII kod je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Proizvodjac racunarske opreme." />
+<odgovori choice="Programski jezik." />
+<odgovori choice="Standardni nacin zapisivanja znakova." correct="1" />
+<odgovori choice="Skracenica za americku industriju racunara." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Pronadjite netacan odgovor:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice=" U RAM memoriji se podaci mogu pisati i citati." />
+<odgovori choice="Iz ROM memoriji se podaci mogu samo citati." />
+<odgovori choice="Iskljucivanjem racunara podaci u RAM memoriji se gube." />
+<odgovori choice="Iskljucivanjem racunara podaci u ROM memoriji se gube." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="U centralnoj jedinici se nalazi sabirnica ciji je zadatak:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Da omoguci racunsku operaciju sabiranja." />
+<odgovori choice="Da omoguci sve racunske operacije." />
+<odgovori choice="Za povezivanje raznih dijelova racunara." correct="1" />
+<odgovori choice="Za osiguranje stalnog napona u racunaru." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Obrada podataka se vrsi u:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="RAM memoriji." />
+<odgovori choice="ROM memoriji." />
+<odgovori choice="Aritmetisko-logickoj jedinici." correct="1" />
+<odgovori choice="Upravljackoj jedinici." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Magnetni disk sluzi za:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Obradu podataka." />
+<odgovori choice="Zapisivanje i cuvanje podataka." correct="1" />
+<odgovori choice="Kontrolu tacnosti obradjenih podataka." />
+<odgovori choice="Prikaz slike." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Diskete mogu imati format:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="2,25 inca." />
+<odgovori choice="3,25 inca." />
+<odgovori choice="4,25 inca." />
+<odgovori choice="5,25 inca." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Diskete mogu imati format od:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="2,50 inca." />
+<odgovori choice="3,50 inca." correct="1" />
+<odgovori choice="4,50 inca." />
+<odgovori choice="5,50 inca." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Diskete HD od 3,50 inca mogu imati kapacitet od:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="360 Kb." />
+<odgovori choice="1.200 Kb." />
+<odgovori choice="720 Kb." />
+<odgovori choice="1.440 Kb." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Diskete DD od 5,25 inca mogu imati kapacitet od:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="360 Kb." correct="1" />
+<odgovori choice="720 Kb." />
+<odgovori choice="1.200 Kb." />
+<odgovori choice="1.440 Kb." />
+</pitanje>
+
+
+<pitanje> 
+<setup claim="Jedan Kilobajt ima:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="1.000.000 bajta." />
+<odgovori choice="1.000 bajta." />
+<odgovori choice="1.024 bajta." correct="1" />
+<odgovori choice="1.024.000 bajta." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Hardver oznacava:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Elektromehanicke komponenete racunara." />
+<odgovori choice="Mehanicke komponente racunara." />
+<odgovori choice="Elektricne, elektromehanicke i mehanicke komponenete." correct="1" />
+<odgovori choice="Samo elektricne komponente." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Softver oznacava:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Samo Elektricne komponente racunara." />
+<odgovori choice="Memoriju racunara." />
+<odgovori choice="Programe za rada sa racunarom." correct="1" />
+<odgovori choice="Samo materijalne dijelove racunara." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Sistemi za upravljanje bazama podataka sluze za:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Razne tabelarne proracune." />
+<odgovori choice="Obradu teksta." />
+<odgovori choice="Crtanje." />
+<odgovori choice="Obradu velikog broja podataka." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Softver se dijeli na:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Hardver i upravljacki dio." />
+<odgovori choice="Mehanicki i programski dio." />
+<odgovori choice="Upravljacko-logicki i aritmeticki dio." />
+<odgovori choice="Upravljacke i korisnicke programe." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Racunar moze raditi samo sa:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Arapskim brojevima." />
+<odgovori choice="Dekadnim brojnim sistemom." />
+<odgovori choice="Binarnim brojnim sistemom." correct="1" />
+<odgovori choice="Rimskim brojevima." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Asembleri su programski jezici zasnovani na:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Brojnim kodovima." />
+<odgovori choice="Simbolima." correct="1" />
+<odgovori choice="Simbolickim naredbama." />
+<odgovori choice="Govornim naredbama." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Asembler spada u:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Prvu grupu programskih jezika." correct="1" />
+<odgovori choice="Drugu grupu programskih jezika." />
+<odgovori choice="Trecu grupu programskih jezika." />
+<odgovori choice="Cetvrtu grupu programskih jezika." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Fortran spada u:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Prvu grupu programskih jezika." />
+<odgovori choice="Drugu grupu programskih jezika." correct="1" />
+<odgovori choice="Trecu grupu programskih jezika." />
+<odgovori choice="Cetvrtu grupu programskih jezika." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Pascal spada u:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Prvu grupu programskih jezika." />
+<odgovori choice="Drugu grupu programksih jezika." />
+<odgovori choice="Trecu grupu programksih jezika." correct="1" />
+<odgovori choice="Cetvrtu grupu programskih jezika." />
+</pitanje>
+
+<pitanje> 
+<setup claim="C++ spada u:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Prvu grupu programskih jezika." />
+<odgovori choice="Drugu grupu programskih jezika." />
+<odgovori choice="Trecu grupu programskih jezika." />
+<odgovori choice="Cetvrtu grupu programskih jezika." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Prevodilac-kompajler sluzi za:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Prenos podataka izmedju dijelova racunara." />
+<odgovori choice="Zapisivanje podataka na disk." />
+<odgovori choice="Prevodjenje masinskog jezika u simbolicki jezik." />
+<odgovori choice="Prevodjenje simbolickog jezika u masinski jezik." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Mis je jedinica za:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Unosenje podataka." correct="1" />
+<odgovori choice="Ispisivanje podataka." />
+<odgovori choice="Centralna jedinica." />
+<odgovori choice="Jedinica za obradu podataka." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Da bi se podaci mogli slati preko telefonske mreze potrebno je imati:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Mis." />
+<odgovori choice="Modem." correct="1" />
+<odgovori choice="Telefonsku sekretaricu." />
+<odgovori choice="Skener." />
+</pitanje>
+
+<pitanje> 
+<setup claim="RAM je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Spoljasnja memorija." />
+<odgovori choice=" Radna memorija." correct="1" />
+<odgovori choice="PC procesor." />
+<odgovori choice="Fleksibilna tastatura." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Softver je na primjer:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Laserski stampac." />
+<odgovori choice="Centralna jedinica." />
+<odgovori choice="Hard disk." />
+<odgovori choice="Word program." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Jedan megabajt je otprilike:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="1.000 bajta." />
+<odgovori choice="10.000 bajta." />
+<odgovori choice="100.000 bajta." />
+<odgovori choice="1.000.000 bajta." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Pri iskljucivanju racunara sadrzaj RAM-a se:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Ispisuje na stampacu." />
+<odgovori choice="Brise." correct="1" />
+<odgovori choice="Kopira u ROM." />
+<odgovori choice="Zapisuje na disk." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Hardver oznacava:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Programe." />
+<odgovori choice="Masinu." correct="1" />
+<odgovori choice="Podatke." />
+<odgovori choice="Tekst." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Program baza podataka se upotrebljava za:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Konfigurisanje hard diska." />
+<odgovori choice="Pravljenje budzeta." />
+<odgovori choice="Kopiranje dokumenta." />
+<odgovori choice="Registrovanje velikog broja informacija." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Kada upisujes tekst moars pritisnuti taster ENTER:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Poslije svake linije." />
+<odgovori choice="Prije svake linije." />
+<odgovori choice="Poslije svakog pasusa." correct="1" />
+<odgovori choice="Samo na kraju dokumenta." />
+</pitanje>
+
+<pitanje> 
+<setup claim="DOS je skracenica za:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Danski operativni sistem." />
+<odgovori choice="Data organisation system." />
+<odgovori choice="Disk Operating System." correct="1" />
+<odgovori choice="Datamasinski Optimalni sistem." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Centralna jedinica se izmedju ostalog sastoji i od:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Spoljasnje memorije." />
+<odgovori choice="Proizvodne jedinice." />
+<odgovori choice="Upravljacke jedinice." correct="1" />
+<odgovori choice="Stampaca." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Memorijska jedinica je na primjer:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Matricni stampac." />
+<odgovori choice="Hard disk." correct="1" />
+<odgovori choice="PC tastatura." />
+<odgovori choice="Ekran." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Zelis da napravis registar svih kupaca. Za to je najpogodniji:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Baza podataka." correct="1" />
+<odgovori choice="Racunske tablice." />
+<odgovori choice="Program za unos teksta." />
+<odgovori choice="Program za crtanje." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Taster CTRL sluzi za:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Brisanje znaka iza kursora." />
+<odgovori choice="Brisanje znaka ispred kursora." />
+<odgovori choice="U kombinaciji sa nekim drugim tasterom za davanje komandi racunaru." correct="1" />
+<odgovori choice="Stampanje sadrzaja ekrana." />
+</pitanje>
+
+<pitanje> 
+<setup claim="U blizini racunara je dozvoljeno:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Koristiti alkohol." />
+<odgovori choice="Citati uputstvo za rad." correct="1" />
+<odgovori choice="Pusiti cigarete." />
+<odgovori choice="Jesti sladoled." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Jedan megabajt ima:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="1.000 kilobajta." />
+<odgovori choice="1.000.000 kilobajta." />
+<odgovori choice="1.048.576 bajta." correct="1" />
+<odgovori choice="100.000 bajta." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Mikrofon je uredjaj za:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Unos podataka." correct="1" />
+<odgovori choice="Ispis podataka." />
+<odgovori choice="Cuvanje podataka" />
+<odgovori choice="Obradu podataka." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Traktor stampaca je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Uredjaj koji sluzi za transport stampaca." />
+<odgovori choice="Uredjaj koji sluzi za ispis slova." />
+<odgovori choice="Uredjaj za vucenje perforiranog papira." correct="1" />
+<odgovori choice="Uredjaj za zagrijavanje stampaca." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Prva generacija racunara je postojala u periodu:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="1750-1800 godine" />
+<odgovori choice="1936-1946" />
+<odgovori choice="1946-1959" correct="1" />
+<odgovori choice="1959-1972" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Prvi elektronski racunar ENIAK je bio tezak:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="500 kg" />
+<odgovori choice="50 kg" />
+<odgovori choice="2 tone" />
+<odgovori choice="30 tona" correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Operacije na racunaru se izvode veoma brzo:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="do 1.000 operacija u minuti." />
+<odgovori choice="do 1.000.000 operacija u minuti" />
+<odgovori choice="do 10.000 operacija u sekundi." />
+<odgovori choice="do nekoliko miliona operacija u sekundi." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Standardna tastatura racunara ima:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="30 tastera." />
+<odgovori choice="64 tastera." />
+<odgovori choice="102 tastera" correct="1" />
+<odgovori choice="1.024 tastera." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Taster PageUp sluzi za:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Pomjeranje teksta za jednu stranicu naprijed." />
+<odgovori choice="Pomjeranje teksta za jednu stranicu nazad." correct="1" />
+<odgovori choice="Pomjeranje teksta na prvu stranicu." />
+<odgovori choice="Pomjeranje teksta na posljednju stranicu." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Zelimo obrisati jedan znak lijevo od kursora. Koristimo taster:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Delete." />
+<odgovori choice="Space." />
+<odgovori choice="BackSpace." correct="1" />
+<odgovori choice="Enter." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Upisujemo tekst i zelimo preci u novi red. Pritisnucemo:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Delete." />
+<odgovori choice="BackSpace." />
+<odgovori choice="Tab." />
+<odgovori choice="Enter." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Zelimo upisati znak dvotacke (:). Pritisnucemo:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Taster sa dvotackom." />
+<odgovori choice="Shift+taster sa dvotackom." correct="1" />
+<odgovori choice="CapsLock+taster sa dvotackom." />
+<odgovori choice="Alt+taster sa dvotackom." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Prilikom rada su najbucniji:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Ploteri." />
+<odgovori choice="Laserski stampaci." />
+<odgovori choice="Ink-Jet stampaci." />
+<odgovori choice="Matricni stampaci." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Datoteka je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Spisak uredjaja racunara." />
+<odgovori choice="Lista direktorija." />
+<odgovori choice="Skup podataka o nekoj pojavi." />
+<odgovori choice="Skup slogova istih karakteristika." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Slog je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Spisak uredjaja racunara." />
+<odgovori choice="Udruzenje ljudi koji rade sa racunarom." />
+<odgovori choice="Skup podataka o nekoj pojavi." correct="1" />
+<odgovori choice="Podatak o velicini diska." />
+</pitanje>
+
+<pitanje> 
+<setup claim="C je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Tip racunara." />
+<odgovori choice="Tip diska." />
+<odgovori choice="Programski jezik." correct="1" />
+<odgovori choice="Operativni sistem." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Binarni broj 1100 je dekadni broj:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="6" />
+<odgovori choice="8" />
+<odgovori choice="10" />
+<odgovori choice="12" correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="LapTop racunar je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Laserski racunar." />
+<odgovori choice="Racunar sa kucistem u vidu uspravnog kvadra." />
+<odgovori choice="Racunar sa kucistem u vidu polozenog kvadra." />
+<odgovori choice="Racunar u kucistu velicine torbe za spise." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Rezolucija ekrana je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Napon struje sa kojim radi ekran." />
+<odgovori choice="Duzina i visina ekrana." />
+<odgovori choice="Broj osvjetljenih tacaka na jednom centimetru povrsine." correct="1" />
+<odgovori choice="Broj boja koje moze prikazati ekran." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Oznaka 80486 je oznaka za:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Tip diska." />
+<odgovori choice="Tip procesora." correct="1" />
+<odgovori choice="Tip ekrana." />
+<odgovori choice="Tip memorije. " />
+</pitanje>
+
+<pitanje> 
+<setup claim="Podaci u ROM memoriji se poslije gasenja racunara:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Brisu." />
+<odgovori choice="Upisuju na disk." />
+<odgovori choice="Ostaju nepromijenjeni." correct="1" />
+<odgovori choice="Ispisuju na stampac." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Pronadjite tacnu konstataciju:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Funkcionalni tasteri su ESCAPE, ENTER i BACKSPACE." />
+<odgovori choice="Fortran je dio hardvera." />
+<odgovori choice="Tastatura je jedinica za unos podataka." correct="1" />
+<odgovori choice="Kilobajt je jedinica za rezoluciju ekrana." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Pronadjite netacnu konstataciju:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Laserski stampac je manje bucan od matricnog stampaca." />
+<odgovori choice="Ploter je uredjaj za unos podataka." correct="1" />
+<odgovori choice="Taster Delete brise jedan znak desno od kursora." />
+<odgovori choice="Procesor trosi veoma malo struje." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Softver se dijeli na:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Upravljacki i korisnicki." correct="1" />
+<odgovori choice="Masinski i elektronski." />
+<odgovori choice="Upravljacki i elektronski." />
+<odgovori choice="Masinski i korisnicki." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Racunarski sistem je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Mreza racunara." />
+<odgovori choice="Hardver i softver." correct="1" />
+<odgovori choice="Racunar i stampac." />
+<odgovori choice="Racunar, stampac i modem." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Elementarna informacija je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Skup slicnih podataka." />
+<odgovori choice="Skup najmanje tri razlicita podatka o istoj pojavi." />
+<odgovori choice="Skup koji sadrzi tri podatka - pojavu, atribut i vrijednost." />
+<odgovori choice="Skup koji sadrzi pojavu, atribut, vrijednost i vrijeme." correct="1" />
+</pitanje>
+
+
+<pitanje> 
+<setup claim="Informacija kao izraz se prvi put koristi:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="U Aristotelovo doba." correct="1" />
+<odgovori choice="U Paskalovo doba." />
+<odgovori choice="Pocetkom XX vijeka." />
+<odgovori choice="1960 godine." />
+</pitanje>
+
+
+<pitanje> 
+<setup claim="Dekoder je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />
+<odgovori choice="Organi za govor." />
+<odgovori choice="Mikrofon." />
+<odgovori choice="Katodna cijev." correct="1" />
+<odgovori choice="Kamera." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Koder je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />
+<odgovori choice="Katodna cijev." />
+<odgovori choice="Slusalica." />
+<odgovori choice="Organi sluha." />
+<odgovori choice="Antena." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Podatak postaje informacija:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />
+<odgovori choice="Tek onda kada se podatak obradi." />
+<odgovori choice="Tek onda kada se podatak proslijedi." />
+<odgovori choice="Tek onda kada se podatak primi." />
+<odgovori choice="Tek onda kada se podatak pocne koristiti." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Algoritam je:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />
+<odgovori choice="Muzicka jedinica mjere." />
+<odgovori choice="Sinonim za proceduru." />
+<odgovori choice="Skup koraka koji vode rjesenju datog problema." />
+<odgovori choice="Kao pod 3 ali ako se moze primjeniti na sve probleme iste klase." correct="1" />
+</pitanje>
+
+</quiz>

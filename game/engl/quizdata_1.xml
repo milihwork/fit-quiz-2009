@@ -1,0 +1,950 @@
+<?xml version="1.0" encoding="utf-8"?>
+<quiz>
+<globalSettings titleText="BEGINNER LEVEL" titleSize="24" />
+
+<pitanje>                                                                   
+<setup claim="Data is:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="A message transmitted from a sender to a receiver." />
+<odgovori choice="A record of a phenomenon, an attribute of the phenomenon, and the value of the phenomenon." />
+<odgovori choice="A record of a phenomenon based on which certain actions are taken." correct="1" />
+<odgovori choice="Some information." />
+</pitanje>
+
+<pitanje> 
+<setup claim="A monitor is a device for:? (select 2)" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="check" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Output device." correct="1" />
+<odgovori choice="Data storage." />
+<odgovori choice="Data processing." />
+<odgovori choice="Displaying processed data." correct="1"/>
+</pitanje>
+
+<pitanje> 
+<setup claim="Informatics is the science that deals with:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Data collection." />
+<odgovori choice="Data collection and processing." />
+<odgovori choice="Collection, processing, and forwarding of information." correct="1" />
+<odgovori choice="Collection, processing, and sending of messages." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The first calculating machine was:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Difference Engine." />
+<odgovori choice="Univac." />
+<odgovori choice="Eniac." />
+<odgovori choice="Abacus." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="The first mechanical calculating machine was:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Pascal's machine." correct="1" />
+<odgovori choice="Difference Engine." />
+<odgovori choice="Analytical Engine." />
+<odgovori choice="Abacus." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The first calculating machine that had all the characteristics of a computer was:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Pascal's machine." />
+<odgovori choice="Difference Engine." />
+<odgovori choice="Analytical Engine." correct="1" />
+<odgovori choice="Univac." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The first electronic computer was:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Mark I." />
+<odgovori choice="Abacus." />
+<odgovori choice="Eniac." correct="1" />
+<odgovori choice="Univac." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The first commercial computer was:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Univac." correct="1" />
+<odgovori choice="Eniac." />
+<odgovori choice="Abacus." />
+<odgovori choice="Mark I." />
+</pitanje>
+
+<pitanje> 
+<setup claim="An integrated circuit is:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="A vacuum tube." />
+<odgovori choice="A relay." />
+<odgovori choice="Transistors grouped on a single substrate." correct="1" />
+<odgovori choice="A punched card." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The first generation of computers was based on:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Transistors." />
+<odgovori choice="Vacuum tubes." correct="1" />
+<odgovori choice="Integrated circuits." />
+<odgovori choice="Chips." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The second generation of computers was based on:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Transistors." correct="1" />
+<odgovori choice="Vacuum tubes." />
+<odgovori choice="Mechanical cards." />
+<odgovori choice="Punched cards." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The third generation of computers was based on:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Transistors." />
+<odgovori choice="LSI integrated circuits." correct="1" />
+<odgovori choice="VLSI integrated circuits." />
+<odgovori choice="Artificial Intelligence." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The fourth generation of computers was based on:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Vacuum tubes." />
+<odgovori choice="Transistors." />
+<odgovori choice="LSI integrated circuits." />
+<odgovori choice="VLSI integrated circuits." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="What is a computer:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="A device that, based on data, solves a problem." correct="1" />
+<odgovori choice="A device used only for gaming." />
+<odgovori choice="A device used only for writing text." />
+<odgovori choice="A device used only for various mathematical calculations." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The working principle of a computer is based on:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Data input and processing." />
+<odgovori choice="Data processing." />
+<odgovori choice="Data input, processing, and forwarding." correct="1" />
+<odgovori choice="Data forwarding." />
+</pitanje>
+
+<pitanje> 
+<setup claim="A characteristic of a computer is:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Hastiness." />
+<odgovori choice="Accuracy." correct="1" />
+<odgovori choice="Fatigue." />
+<odgovori choice="Forgetfulness." />
+</pitanje>
+
+<pitanje> 
+<setup claim="A characteristic of a computer is:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Limited repetition of operations." />
+<odgovori choice="Unlimited repetition of operations." correct="1" />
+<odgovori choice="Inadaptability." />
+<odgovori choice="Subjectivity." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The basic parts of a computer are:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Monitor, central unit, keyboard." correct="1" />
+<odgovori choice="Monitor, printer, mouse." />
+<odgovori choice="Plotter, scanner, and modem." />
+<odgovori choice="Central unit and monitor." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The central unit case contains:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Processor, mouse, screen, and speaker." />
+<odgovori choice="Processor, memories, keyboard, and disk." />
+<odgovori choice="Modem, plotter, and processor." />
+<odgovori choice="Processor, memory, disk, floppy drive, speaker." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="A monitor is a device for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Data input." />
+<odgovori choice="Data storage." />
+<odgovori choice="Data processing." />
+<odgovori choice="Displaying processed data." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="A cursor is:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="A person attending a course." />
+<odgovori choice="A button for adjusting brightness on the monitor." />
+<odgovori choice="An indicator of the character input position on the screen." correct="1" />
+<odgovori choice="A switch to turn on the monitor." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The Caps Lock key is used for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Locking the keyboard." />
+<odgovori choice="Typing a capital letter." />
+<odgovori choice="Typing only capital letters." correct="1" />
+<odgovori choice="Typing only lowercase letters." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The Shift key is used for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Locking the keyboard." />
+<odgovori choice="Typing only lowercase letters." />
+<odgovori choice="Typing only capital letters." />
+<odgovori choice="Typing a capital letter." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="The Enter key is used for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Entering data into the computer." />
+<odgovori choice="Typing capital letters." />
+<odgovori choice="Marking the end of a command." correct="1" />
+<odgovori choice="Printing data to the printer." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The Enter key is used for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Typing special characters." />
+<odgovori choice="Moving to a new line." correct="1" />
+<odgovori choice="Deleting text." />
+<odgovori choice="Copying text." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The BackSpace key is used for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Correcting text by deleting one character to the left." correct="1" />
+<odgovori choice="Deleting a line of text." />
+<odgovori choice="Inserting text." />
+<odgovori choice="Canceling the previous command." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The Escape (ESC) key is used for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Immediate interruption of a program." correct="1" />
+<odgovori choice="Exiting Windows programs." />
+<odgovori choice="Deleting words." />
+<odgovori choice="Inserting text." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The Space key is used for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Deleting letters in front of the cursor." />
+<odgovori choice="Inserting an empty space in front of the cursor." correct="1" />
+<odgovori choice="Inserting a specific letter behind the cursor." />
+<odgovori choice="Deleting a part of the text." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The Delete key is used for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Deleting a line of text." />
+<odgovori choice="Deleting words." />
+<odgovori choice="Deleting the letter to the right of the cursor." correct="1" />
+<odgovori choice="Deleting the letter to the left of the cursor." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The F2 key is used for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Calculating mathematical functions with two unknowns." />
+<odgovori choice="Assigning certain functions to that key." correct="1" />
+<odgovori choice="Running the Help program." />
+<odgovori choice="It has no specific function." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The End key is used for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Stopping work with the computer." />
+<odgovori choice="Exiting Windows programs." />
+<odgovori choice="Placing the cursor at the end of a line (screen)." correct="1" />
+<odgovori choice="Moving the cursor in various directions." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The NumLock key is used for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Turning the numeric part of the keyboard into a small calculator." correct="1" />
+<odgovori choice="Moving the cursor to the beginning of the text." />
+<odgovori choice="Moving the text up one page." />
+<odgovori choice="Moving the cursor down one page." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The / key is used for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Marking the root directory." />
+<odgovori choice="Marking Multiplication." />
+<odgovori choice="Marking division." correct="1" />
+<odgovori choice="Writing notes in a program." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The Line Feed key on a printer is used for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Moving by one page." />
+<odgovori choice="Moving to the end of the page." />
+<odgovori choice="Moving by one line." correct="1" />
+<odgovori choice="Moving to the beginning of the page." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The most noise during operation is made by:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Laser printers." />
+<odgovori choice="Dot matrix printers." correct="1" />
+<odgovori choice="Ink-jet printers." />
+<odgovori choice="Ploters." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Which is not an input unit:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Keyboard." />
+<odgovori choice="Mouse." />
+<odgovori choice="Floppy disk." />
+<odgovori choice="Plotter." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Which is not an input unit:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Mouse." />
+<odgovori choice="Joystick." />
+<odgovori choice="Tablet." />
+<odgovori choice="Light indicator." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="A Byte is:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="A representation of a number in hexadecimal system." />
+<odgovori choice="A binary digit." />
+<odgovori choice="A unit of measurement consisting of 8 bits." correct="1" />
+<odgovori choice="A unit of measurement consisting of two bits." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The smallest unit of memory measurement is:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Byte." />
+<odgovori choice="Bit." correct="1" />
+<odgovori choice="Kilobyte." />
+<odgovori choice="Megabyte." />
+</pitanje>
+
+<pitanje> 
+<setup claim="ASCII code is:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="A computer equipment manufacturer." />
+<odgovori choice="A programming language." />
+<odgovori choice="A standard way of encoding characters." correct="1" />
+<odgovori choice="An abbreviation for the American computer industry." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Find the incorrect statement:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Data can be written and read in RAM memory." />
+<odgovori choice="Data can only be read from ROM memory." />
+<odgovori choice="When the computer is turned off, data in RAM is lost." />
+<odgovori choice="When the computer is turned off, data in ROM is lost." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="There is a bus in the central unit whose task is:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="To enable the arithmetic operation of addition." />
+<odgovori choice="To enable all arithmetic operations." />
+<odgovori choice="To connect various parts of the computer." correct="1" />
+<odgovori choice="To ensure a constant voltage in the computer." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Data processing is performed in:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="RAM memory." />
+<odgovori choice="ROM memory." />
+<odgovori choice="Arithmetic-Logic Unit." correct="1" />
+<odgovori choice="Control Unit." />
+</pitanje>
+
+<pitanje> 
+<setup claim="A magnetic disk is used for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Data processing." />
+<odgovori choice="Recording and storing data." correct="1" />
+<odgovori choice="Controlling the accuracy of processed data." />
+<odgovori choice="Displaying an image." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Floppy disks can have the format:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="2.25 inches." />
+<odgovori choice="3.25 inches." />
+<odgovori choice="4.25 inches." />
+<odgovori choice="5.25 inches." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Floppy disks can have the format of:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="2.50 inches." />
+<odgovori choice="3.50 inches." correct="1" />
+<odgovori choice="4.50 inches." />
+<odgovori choice="5.50 inches." />
+</pitanje>
+
+<pitanje> 
+<setup claim="HD floppy disks of 3.50 inches can have a capacity of:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="360 Kb." />
+<odgovori choice="1,200 Kb." />
+<odgovori choice="720 Kb." />
+<odgovori choice="1,440 Kb." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="DD floppy disks of 5.25 inches can have a capacity of:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="360 Kb." correct="1" />
+<odgovori choice="720 Kb." />
+<odgovori choice="1,200 Kb." />
+<odgovori choice="1,440 Kb." />
+</pitanje>
+
+<pitanje> 
+<setup claim="One Kilobyte has:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="1,000,000 bytes." />
+<odgovori choice="1,000 bytes." />
+<odgovori choice="1,024 bytes." correct="1" />
+<odgovori choice="1,024,000 bytes." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Hardware refers to:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Electromechanical components of a computer." />
+<odgovori choice="Mechanical components of a computer." />
+<odgovori choice="Electrical, electromechanical, and mechanical components." correct="1" />
+<odgovori choice="Only electrical components." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Software refers to:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Only electrical components of a computer." />
+<odgovori choice="Computer memory." />
+<odgovori choice="Programs for working with a computer." correct="1" />
+<odgovori choice="Only material parts of a computer." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Database management systems are used for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Various tabular calculations." />
+<odgovori choice="Text processing." />
+<odgovori choice="Drawing." />
+<odgovori choice="Processing a large amount of data." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Software is divided into:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Hardware and control part." />
+<odgovori choice="Mechanical and program part." />
+<odgovori choice="Control-logic and arithmetic part." />
+<odgovori choice="System and application programs." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="A computer can only work with:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Arabic numbers." />
+<odgovori choice="Decimal number system." />
+<odgovori choice="Binary number system." correct="1" />
+<odgovori choice="Roman numerals." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Assemblers are programming languages based on:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Number codes." />
+<odgovori choice="Symbols." correct="1" />
+<odgovori choice="Symbolic commands." />
+<odgovori choice="Voice commands." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Assembler belongs to:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="The first group of programming languages." correct="1" />
+<odgovori choice="The second group of programming languages." />
+<odgovori choice="The third group of programming languages." />
+<odgovori choice="The fourth group of programming languages." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Fortran belongs to:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="The first group of programming languages." />
+<odgovori choice="The second group of programming languages." correct="1" />
+<odgovori choice="The third group of programming languages." />
+<odgovori choice="The fourth group of programming languages." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Pascal belongs to:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="The first group of programming languages." />
+<odgovori choice="The second group of programming languages." />
+<odgovori choice="The third group of programming languages." correct="1" />
+<odgovori choice="The fourth group of programming languages." />
+</pitanje>
+
+<pitanje> 
+<setup claim="C++ belongs to:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="The first group of programming languages." />
+<odgovori choice="The second group of programming languages." />
+<odgovori choice="The third group of programming languages." />
+<odgovori choice="The fourth group of programming languages." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="A compiler is used for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Data transfer between parts of the computer." />
+<odgovori choice="Writing data to a disk." />
+<odgovori choice="Translating machine language into symbolic language." />
+<odgovori choice="Translating symbolic language into machine language." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="A mouse is a unit for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Inputting data." correct="1" />
+<odgovori choice="Printing data." />
+<odgovori choice="Central unit." />
+<odgovori choice="Data processing unit." />
+</pitanje>
+
+<pitanje> 
+<setup claim="To send data over a telephone network, it is necessary to have:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="A mouse." />
+<odgovori choice="A modem." correct="1" />
+<odgovori choice="A telephone answering machine." />
+<odgovori choice="A scanner." />
+</pitanje>
+
+<pitanje> 
+<setup claim="RAM is:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="External memory." />
+<odgovori choice="Working memory." correct="1" />
+<odgovori choice="PC processor." />
+<odgovori choice="Flexible keyboard." />
+</pitanje>
+
+<pitanje> 
+<setup claim="An example of software is:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Laser printer." />
+<odgovori choice="Central unit." />
+<odgovori choice="Hard disk." />
+<odgovori choice="Word program." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="One megabyte is approximately:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="1,000 bytes." />
+<odgovori choice="10,000 bytes." />
+<odgovori choice="100,000 bytes." />
+<odgovori choice="1,000,000 bytes." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="When turning off the computer, the content of RAM is:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Printed on the printer." />
+<odgovori choice="Deleted." correct="1" />
+<odgovori choice="Copied to ROM." />
+<odgovori choice="Recorded on the disk." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Hardware refers to:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Programs." />
+<odgovori choice="The machine." correct="1" />
+<odgovori choice="Data." />
+<odgovori choice="Text." />
+</pitanje>
+
+<pitanje> 
+<setup claim="A database program is used for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Configuring the hard disk." />
+<odgovori choice="Making a budget." />
+<odgovori choice="Copying documents." />
+<odgovori choice="Registering a large amount of information." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="When typing text, you must press the ENTER key:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="After every line." />
+<odgovori choice="Before every line." />
+<odgovori choice="After every paragraph." correct="1" />
+<odgovori choice="Only at the end of the document." />
+</pitanje>
+
+<pitanje> 
+<setup claim="DOS is an abbreviation for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Danish operating system." />
+<odgovori choice="Data organisation system." />
+<odgovori choice="Disk Operating System." correct="1" />
+<odgovori choice="Datamasinski Optimalni sistem." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The central unit also consists of, among other things:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="External memory." />
+<odgovori choice="Production unit." />
+<odgovori choice="Control Unit." correct="1" />
+<odgovori choice="Printer." />
+</pitanje>
+
+<pitanje> 
+<setup claim="A memory unit is, for example:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Dot matrix printer." />
+<odgovori choice="Hard disk." correct="1" />
+<odgovori choice="PC keyboard." />
+<odgovori choice="Screen." />
+</pitanje>
+
+<pitanje> 
+<setup claim="You want to create a register of all customers. The most suitable for this is:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="A database." correct="1" />
+<odgovori choice="Calculation tables (spreadsheets)." />
+<odgovori choice="A word processor." />
+<odgovori choice="A drawing program." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The CTRL key is used for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Deleting the character behind the cursor." />
+<odgovori choice="Deleting the character in front of the cursor." />
+<odgovori choice="In combination with another key to give commands to the computer." correct="1" />
+<odgovori choice="Printing screen content." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Near a computer, it is allowed to:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Use alcohol." />
+<odgovori choice="Read the operating instructions." correct="1" />
+<odgovori choice="Smoke cigarettes." />
+<odgovori choice="Eat ice cream." />
+</pitanje>
+
+<pitanje> 
+<setup claim="One megabyte has:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="1,000 kilobytes." />
+<odgovori choice="1,000,000 kilobytes." />
+<odgovori choice="1,048,576 bytes." correct="1" />
+<odgovori choice="100,000 bytes." />
+</pitanje>
+
+<pitanje> 
+<setup claim="A microphone is a device for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Inputting data." correct="1" />
+<odgovori choice="Outputting data." />
+<odgovori choice="Saving data." />
+<odgovori choice="Processing data." />
+</pitanje>
+
+<pitanje> 
+<setup claim="A printer tractor is:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="A device used to transport the printer." />
+<odgovori choice="A device used for printing letters." />
+<odgovori choice="A device for pulling perforated paper." correct="1" />
+<odgovori choice="A device for heating the printer." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The first generation of computers existed in the period:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Years 1750-1800." />
+<odgovori choice="1936-1946." />
+<odgovori choice="1946-1959." correct="1" />
+<odgovori choice="1959-1972." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The first electronic computer ENIAC weighed:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="500 kg." />
+<odgovori choice="50 kg." />
+<odgovori choice="2 tons." />
+<odgovori choice="30 tons." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Operations on a computer are performed very quickly:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Up to 1,000 operations per minute." />
+<odgovori choice="Up to 1,000,000 operations per minute." />
+<odgovori choice="Up to 10,000 operations per second." />
+<odgovori choice="Up to several million operations per second." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="A standard computer keyboard has:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="30 keys." />
+<odgovori choice="64 keys." />
+<odgovori choice="102 keys." correct="1" />
+<odgovori choice="1,024 keys." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The PageUp key is used for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Moving the text forward one page." />
+<odgovori choice="Moving the text back one page." correct="1" />
+<odgovori choice="Moving the text to the first page." />
+<odgovori choice="Moving the text to the last page." />
+</pitanje>
+
+<pitanje> 
+<setup claim="We want to delete one character to the left of the cursor. We use the key:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Delete." />
+<odgovori choice="Space." />
+<odgovori choice="BackSpace." correct="1" />
+<odgovori choice="Enter." />
+</pitanje>
+
+<pitanje> 
+<setup claim="We are typing text and want to move to a new line. We will press:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Delete." />
+<odgovori choice="BackSpace." />
+<odgovori choice="Tab." />
+<odgovori choice="Enter." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="We want to type a colon symbol (:). We will press:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="The colon key." />
+<odgovori choice="Shift + colon key." correct="1" />
+<odgovori choice="CapsLock + colon key." />
+<odgovori choice="Alt + colon key." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The noisiest during operation are:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Plotters." />
+<odgovori choice="Laser printers." />
+<odgovori choice="Ink-Jet printers." />
+<odgovori choice="Dot matrix printers." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="A file is:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="A list of computer devices." />
+<odgovori choice="A directory list." />
+<odgovori choice="A collection of data about a phenomenon." />
+<odgovori choice="A collection of records with the same characteristics." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="A record is:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="A list of computer devices." />
+<odgovori choice="An association of people working with computers." />
+<odgovori choice="A collection of data about a phenomenon." correct="1" />
+<odgovori choice="Data about the disk size." />
+</pitanje>
+
+<pitanje> 
+<setup claim="C is:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="A type of computer." />
+<odgovori choice="A type of disk." />
+<odgovori choice="A programming language." correct="1" />
+<odgovori choice="An operating system." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Binary number 1100 is decimal number:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="6." />
+<odgovori choice="8." />
+<odgovori choice="10." />
+<odgovori choice="12." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="A Laptop computer is:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="A laser computer." />
+<odgovori choice="A computer with a vertical tower case." />
+<odgovori choice="A computer with a horizontal desktop case." />
+<odgovori choice="A computer in a case the size of a briefcase." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Screen resolution is:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="The voltage of the current the screen works with." />
+<odgovori choice="The length and height of the screen." />
+<odgovori choice="The number of illuminated dots on one square unit of surface." correct="1" />
+<odgovori choice="The number of colors the screen can display." />
+</pitanje>
+
+<pitanje> 
+<setup claim="The mark 80486 is a mark for:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="A disk type." />
+<odgovori choice="A processor type." correct="1" />
+<odgovori choice="A screen type." />
+<odgovori choice="A memory type." />
+</pitanje>
+
+<pitanje> 
+<setup claim="After turning off the computer, data in ROM memory:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Are deleted." />
+<odgovori choice="Are written to the disk." />
+<odgovori choice="Remain unchanged." correct="1" />
+<odgovori choice="Are printed on a printer." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Find the correct statement:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="Functional keys are ESCAPE, ENTER, and BACKSPACE." />
+<odgovori choice="Fortran is a piece of hardware." />
+<odgovori choice="The keyboard is a data input unit." correct="1" />
+<odgovori choice="A kilobyte is a unit for screen resolution." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Find the incorrect statement:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="A laser printer is less noisy than a dot matrix printer." />
+<odgovori choice="A plotter is a device for inputting data." correct="1" />
+<odgovori choice="The Delete key deletes one character to the right of the cursor." />
+<odgovori choice="The processor consumes very little power." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Software is divided into:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="System and application." correct="1" />
+<odgovori choice="Machine and electronic." />
+<odgovori choice="System and electronic." />
+<odgovori choice="Machine and application." />
+</pitanje>
+
+<pitanje> 
+<setup claim="A computer system is:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="A computer network." />
+<odgovori choice="Hardware and software." correct="1" />
+<odgovori choice="A computer and a printer." />
+<odgovori choice="A computer, a printer, and a modem." />
+</pitanje>
+
+<pitanje> 
+<setup claim="Elementary information is:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="A set of similar data." />
+<odgovori choice="A set of at least three different pieces of data about the same phenomenon." />
+<odgovori choice="A set containing three pieces of data - phenomenon, attribute, and value." />
+<odgovori choice="A set containing phenomenon, attribute, value, and time." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Information as a term was first used:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />  
+<odgovori choice="In Aristotle's time." correct="1" />
+<odgovori choice="In Pascal's time." />
+<odgovori choice="At the beginning of the XX century." />
+<odgovori choice="In the year 1960." />
+</pitanje>
+
+<pitanje> 
+<setup claim="A decoder is:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />
+<odgovori choice="Organs for speech." />
+<odgovori choice="A microphone." />
+<odgovori choice="A cathode ray tube." correct="1" />
+<odgovori choice="A camera." />
+</pitanje>
+
+<pitanje> 
+<setup claim="A coder is:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />
+<odgovori choice="A cathode ray tube." />
+<odgovori choice="A handset/headphone." />
+<odgovori choice="Hearing organs." />
+<odgovori choice="An antenna." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="Data becomes information:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />
+<odgovori choice="Only once the data is processed." />
+<odgovori choice="Only once the data is forwarded." />
+<odgovori choice="Only once the data is received." />
+<odgovori choice="Only once the data starts being used." correct="1" />
+</pitanje>
+
+<pitanje> 
+<setup claim="An algorithm is:" W="450" H="30" fS="14" fC="0x386CBA" oH="30" vrsta="radio" level = "easy"/>
+<img slika = "" />
+<odgovori choice="A musical unit of measurement." />
+<odgovori choice="A synonym for a procedure." />
+<odgovori choice="A set of steps leading to the solution of a given problem." />
+<odgovori choice="Same as 3 but if it can be applied to all problems of the same class." correct="1" />
+</pitanje>
+
+</quiz>
