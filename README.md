@@ -29,8 +29,8 @@ quiz_flash/
 ├── game/
 │   ├── game.html       # Ruffle player + SWF loader
 │   ├── game.swf        # Original Flash quiz (commit this binary)
-│   ├── bos/            # Bosnian quiz XML (quizdata_*.xml)
-│   └── engl/           # English quiz XML (quizdata_*.xml)
+│   ├── bos/            # Bosnian quiz XML (QuizData_*.xml)
+│   └── engl/           # English quiz XML (QuizData_*.xml)
 ├── README.md
 ├── LICENSE
 ├── .gitignore
