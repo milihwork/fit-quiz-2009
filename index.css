@@ -24,6 +24,16 @@ h1 {
   color: #f0f6fc;
 }
 
+h1 a {
+  color: #58a6ff;
+  text-decoration: none;
+}
+
+h1 a:hover {
+  color: #79c0ff;
+  text-decoration: underline;
+}
+
 .subtitle {
   font-size: 0.9rem;
   color: #8b949e;
